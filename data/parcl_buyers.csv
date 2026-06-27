@@ -1,0 +1,1531 @@
+client_id,client_type,gender,country,region,date_of_birth,acquisition_purpose,loan_applied,referral_channel,satisfaction_score
+PCL10001,Corporate,Male,USA,North America,1969-07-23,Investment,0,Agent Referral,4.1
+PCL10002,Individual,Male,USA,North America,1959-11-16,Investment,0,Website,4.1
+PCL10003,Corporate,Male,Singapore,Asia Pacific,1986-11-11,Investment,0,Word of Mouth,4.2
+PCL10004,Corporate,Male,Germany,Europe,1976-12-24,Investment,0,Word of Mouth,4.7
+PCL10005,Corporate,Non-Binary,UK,Europe,1972-01-18,Personal Use,1,Website,4.1
+PCL10006,Corporate,Female,UK,Europe,1986-12-21,Investment,1,Website,4.1
+PCL10007,Corporate,Male,Germany,Europe,1973-09-07,Both,1,Event/Expo,4.7
+PCL10008,Corporate,Female,Germany,Europe,1964-12-14,Investment,0,Website,4.3
+PCL10009,Individual,Female,Singapore,Asia Pacific,1964-01-16,Investment,0,Agent Referral,4.0
+PCL10010,Corporate,Male,UK,Europe,1977-01-06,Personal Use,0,Social Media,4.5
+PCL10011,Corporate,Female,China,Asia Pacific,1968-06-11,Investment,0,Agent Referral,4.0
+PCL10012,Individual,Female,Singapore,Asia Pacific,1971-02-10,Investment,0,Website,4.0
+PCL10013,Individual,Male,USA,North America,1998-06-06,Personal Use,0,Social Media,3.7
+PCL10014,Corporate,Male,Singapore,Asia Pacific,1982-09-29,Investment,0,Website,2.9
+PCL10015,Individual,Female,UAE,Middle East,1968-10-08,Investment,1,Word of Mouth,4.1
+PCL10016,Individual,Non-Binary,USA,North America,1981-01-04,Investment,1,Word of Mouth,3.9
+PCL10017,Individual,Female,India,South Asia,1998-08-03,Personal Use,1,Website,3.0
+PCL10018,Individual,Male,USA,North America,1994-09-30,Personal Use,1,Website,3.8
+PCL10019,Individual,Male,India,South Asia,2000-09-19,Both,1,Word of Mouth,3.1
+PCL10020,Corporate,Female,China,Asia Pacific,1983-05-21,Investment,0,Social Media,3.5
+PCL10021,Corporate,Non-Binary,USA,North America,1964-11-01,Investment,0,Website,4.9
+PCL10022,Corporate,Male,UK,Europe,1970-10-22,Investment,0,Website,3.8
+PCL10023,Individual,Male,USA,North America,1997-01-28,Personal Use,1,Website,3.6
+PCL10024,Individual,Male,UAE,Middle East,1967-04-02,Both,1,Social Media,3.5
+PCL10025,Corporate,Male,Singapore,Asia Pacific,1970-10-07,Both,0,Agent Referral,3.9
+PCL10026,Corporate,Male,UAE,Middle East,1959-09-18,Investment,0,Event/Expo,4.3
+PCL10027,Individual,Male,UAE,Middle East,1959-12-22,Personal Use,0,Agent Referral,4.3
+PCL10028,Individual,Male,Canada,North America,1989-09-03,Personal Use,1,Event/Expo,3.8
+PCL10029,Corporate,Male,China,Asia Pacific,1967-03-30,Both,1,Word of Mouth,3.9
+PCL10030,Individual,Male,Canada,North America,1991-10-24,Both,0,Social Media,3.4
+PCL10031,Individual,Male,Australia,Asia Pacific,2000-09-14,Personal Use,1,Social Media,3.2
+PCL10032,Individual,Male,Australia,Asia Pacific,1990-02-08,Investment,1,Social Media,4.7
+PCL10033,Individual,Male,China,Asia Pacific,1983-08-25,Investment,0,Website,4.2
+PCL10034,Individual,,Singapore,Asia Pacific,1960-07-30,Personal Use,0,Agent Referral,4.3
+PCL10035,Individual,,UK,Europe,1995-04-16,Personal Use,1,,4.1
+PCL10036,Individual,Male,India,South Asia,1989-12-16,Investment,1,Website,2.9
+PCL10037,Individual,Male,UK,Europe,1969-05-15,Investment,0,Agent Referral,4.3
+PCL10038,Individual,Female,UK,Europe,1970-08-07,Both,0,Social Media,4.0
+PCL10039,Corporate,Male,UAE,Middle East,1971-10-24,Investment,0,Agent Referral,4.2
+PCL10040,Individual,Male,USA,North America,1991-01-22,Personal Use,1,Website,3.7
+PCL10041,Individual,Female,UAE,Middle East,1960-06-12,Investment,0,Social Media,4.6
+PCL10042,Individual,Male,USA,North America,1953-01-12,Personal Use,0,Social Media,4.7
+PCL10043,Individual,Male,Singapore,Asia Pacific,1967-09-03,Investment,0,Agent Referral,
+PCL10044,Corporate,Female,UAE,Middle East,1965-10-19,Investment,0,Agent Referral,
+PCL10045,Corporate,Male,USA,North America,1965-07-14,Investment,0,Word of Mouth,4.2
+PCL10046,Corporate,Male,UK,Europe,1981-11-19,Investment,0,Word of Mouth,3.8
+PCL10047,Corporate,Male,USA,North America,1973-05-17,Investment,0,Agent Referral,3.7
+PCL10048,Individual,Male,USA,North America,2000-06-17,Personal Use,1,Agent Referral,4.2
+PCL10049,Individual,Male,UK,Europe,1982-10-16,Investment,0,Word of Mouth,4.7
+PCL10050,Individual,Male,UK,Europe,1974-12-15,Both,0,Social Media,3.3
+PCL10051,Individual,Male,Australia,Asia Pacific,1992-03-27,Investment,1,Social Media,3.8
+PCL10052,Corporate,Male,China,Asia Pacific,1959-03-26,Both,1,Agent Referral,4.0
+PCL10053,Individual,Male,Singapore,Asia Pacific,1965-09-16,Both,0,,4.4
+PCL10054,Individual,Male,UK,Europe,1998-02-11,Personal Use,0,Website,4.0
+PCL10055,Corporate,Male,Germany,Europe,1968-01-03,Investment,1,Agent Referral,4.4
+PCL10056,Corporate,Male,Germany,Europe,1986-05-30,Investment,0,Agent Referral,4.4
+PCL10057,Corporate,Female,Germany,Europe,1983-06-27,Investment,1,Agent Referral,3.5
+PCL10058,Corporate,Non-Binary,UK,Europe,1966-08-08,Personal Use,0,Social Media,3.7
+PCL10059,Individual,Male,UAE,Middle East,1966-02-07,Both,0,Word of Mouth,4.7
+PCL10060,Corporate,Male,UAE,Middle East,1965-10-16,Both,1,Word of Mouth,4.7
+PCL10061,Individual,Female,Australia,Asia Pacific,1990-02-07,Personal Use,1,Website,3.3
+PCL10062,Individual,Female,Singapore,Asia Pacific,1964-11-20,Both,0,Word of Mouth,4.5
+PCL10063,Individual,Female,Singapore,Asia Pacific,1955-06-05,Investment,1,Website,4.3
+PCL10064,Individual,Male,China,Asia Pacific,1973-12-17,Investment,0,Word of Mouth,3.6
+PCL10065,Individual,Male,Australia,Asia Pacific,1997-03-21,Investment,0,Agent Referral,4.1
+PCL10066,Individual,Male,USA,North America,1962-10-29,Investment,0,Word of Mouth,4.9
+PCL10067,Corporate,Male,UAE,Middle East,1966-07-15,Both,0,Social Media,4.6
+PCL10068,Individual,Male,France,Europe,1971-10-15,Personal Use,0,,4.9
+PCL10069,Individual,Female,India,South Asia,1991-07-15,Personal Use,1,Word of Mouth,3.8
+PCL10070,Individual,Male,Singapore,Asia Pacific,1964-10-20,Both,0,Word of Mouth,4.4
+PCL10071,Individual,Male,USA,North America,1972-01-08,Investment,0,Agent Referral,4.4
+PCL10072,Individual,Non-Binary,USA,North America,1973-04-30,Investment,0,Website,5.0
+PCL10073,Corporate,Male,UAE,Middle East,1988-02-11,Investment,1,Event/Expo,4.2
+PCL10074,Corporate,Male,UK,Europe,1982-07-12,Investment,1,Website,4.7
+PCL10075,Corporate,,UK,Europe,1986-09-04,Investment,1,Website,2.6
+PCL10076,Individual,Male,UAE,Middle East,1975-02-18,Both,0,Event/Expo,4.8
+PCL10077,Individual,Male,Singapore,Asia Pacific,1963-08-22,Personal Use,1,Website,4.2
+PCL10078,Corporate,Male,Germany,Europe,1993-06-15,Investment,1,Social Media,3.8
+PCL10079,Individual,Female,France,Europe,1964-06-29,Both,0,Word of Mouth,4.6
+PCL10080,Corporate,Male,China,Asia Pacific,1969-06-27,Investment,1,Website,3.2
+PCL10081,Individual,Female,Singapore,Asia Pacific,1973-02-02,Both,0,Social Media,
+PCL10082,Corporate,Female,UAE,Middle East,1985-11-12,Investment,0,Social Media,4.1
+PCL10083,Individual,,UK,Europe,1995-10-27,Personal Use,1,Event/Expo,4.5
+PCL10084,Individual,Male,Australia,Asia Pacific,1996-08-17,Both,0,Website,3.3
+PCL10085,Corporate,Male,Singapore,Asia Pacific,1983-02-09,Investment,0,Agent Referral,3.5
+PCL10086,Individual,Non-Binary,Australia,Asia Pacific,1989-09-03,Personal Use,1,Social Media,3.3
+PCL10087,Individual,Male,Canada,North America,1999-05-03,Personal Use,1,Social Media,4.1
+PCL10088,Corporate,Male,UK,Europe,1970-06-28,Investment,1,Agent Referral,4.1
+PCL10089,Individual,Male,India,South Asia,1990-01-14,Personal Use,1,Agent Referral,3.3
+PCL10090,Corporate,Female,UAE,Middle East,1967-01-03,Investment,0,Social Media,4.5
+PCL10091,Individual,Male,UAE,Middle East,1967-08-06,Investment,0,Agent Referral,4.2
+PCL10092,Individual,Male,UAE,Middle East,1963-10-12,Investment,0,Social Media,4.7
+PCL10093,Corporate,Female,UAE,Middle East,1973-11-27,Investment,0,Word of Mouth,4.4
+PCL10094,Corporate,Non-Binary,Singapore,Asia Pacific,1980-04-28,Investment,0,Event/Expo,3.7
+PCL10095,Individual,Male,India,South Asia,1997-04-14,Personal Use,1,Email Campaign,3.4
+PCL10096,Individual,Male,UAE,Middle East,1962-05-22,Investment,0,Social Media,3.5
+PCL10097,Individual,Male,India,South Asia,1996-10-12,Personal Use,1,Website,3.8
+PCL10098,Individual,Male,Singapore,Asia Pacific,1972-02-11,Both,0,Website,4.7
+PCL10099,Individual,Female,UAE,Middle East,1964-04-30,Both,0,Word of Mouth,4.6
+PCL10100,Corporate,Male,UK,Europe,1987-03-28,Both,0,Agent Referral,4.1
+PCL10101,Individual,Female,UK,Europe,1957-09-10,Investment,0,Word of Mouth,4.2
+PCL10102,Individual,Male,UK,Europe,1971-07-21,Both,0,Website,4.5
+PCL10103,Individual,Male,China,Asia Pacific,1974-08-16,Personal Use,1,Agent Referral,4.0
+PCL10104,Corporate,Female,UK,Europe,1969-05-07,Investment,1,Agent Referral,3.5
+PCL10105,Individual,Male,UAE,Middle East,1988-12-22,Investment,1,Agent Referral,4.1
+PCL10106,Corporate,Male,UAE,Middle East,1971-08-30,Investment,0,Website,4.1
+PCL10107,Corporate,Male,USA,North America,1972-04-12,Investment,0,Event/Expo,4.8
+PCL10108,Corporate,Male,China,Asia Pacific,1978-12-12,Investment,0,Social Media,4.3
+PCL10109,Individual,Female,UAE,Middle East,1961-03-15,Investment,0,Website,4.7
+PCL10110,Corporate,Male,Singapore,Asia Pacific,1976-10-25,Personal Use,1,Agent Referral,3.9
+PCL10111,Individual,Female,China,Asia Pacific,1970-05-31,Both,1,Agent Referral,3.2
+PCL10112,Individual,Female,Australia,Asia Pacific,1991-01-13,Personal Use,0,Website,3.6
+PCL10113,Individual,Male,France,Europe,1969-08-05,Investment,0,Website,4.6
+PCL10114,Individual,Female,USA,North America,1952-05-24,Investment,0,Social Media,5.0
+PCL10115,Individual,Male,France,Europe,1982-05-15,Personal Use,0,Email Campaign,4.5
+PCL10116,Individual,Female,China,Asia Pacific,1988-05-03,Investment,1,Social Media,4.4
+PCL10117,Corporate,Female,Singapore,Asia Pacific,1982-02-18,Both,1,Social Media,3.9
+PCL10118,Individual,Female,Canada,North America,1993-06-29,Personal Use,1,Event/Expo,2.9
+PCL10119,Corporate,Female,France,Europe,1973-10-28,Investment,0,Word of Mouth,4.9
+PCL10120,Corporate,Male,Singapore,Asia Pacific,1986-07-24,Both,1,Website,4.3
+PCL10121,Corporate,Male,USA,North America,1987-06-29,Investment,1,Agent Referral,4.3
+PCL10122,Individual,Female,USA,North America,1961-03-24,Personal Use,0,Social Media,3.7
+PCL10123,Corporate,Male,Singapore,Asia Pacific,1982-07-27,Both,0,Agent Referral,4.6
+PCL10124,Corporate,Male,Singapore,Asia Pacific,1978-07-10,Both,1,Agent Referral,3.2
+PCL10125,Individual,Male,UK,Europe,1966-10-10,Investment,0,Word of Mouth,4.8
+PCL10126,Individual,Male,UAE,Middle East,1954-07-03,Personal Use,0,Email Campaign,5.0
+PCL10127,Individual,Male,India,South Asia,1990-11-16,Personal Use,1,Website,3.0
+PCL10128,Corporate,Male,UK,Europe,1972-10-14,Investment,0,Agent Referral,4.4
+PCL10129,Corporate,Male,UK,Europe,1974-04-01,Investment,1,Website,3.9
+PCL10130,Corporate,Male,UK,Europe,1983-02-05,Investment,0,Word of Mouth,
+PCL10131,Corporate,Male,Germany,Europe,1972-05-29,Investment,1,Word of Mouth,3.1
+PCL10132,Individual,Male,UK,Europe,1973-11-28,Investment,0,Email Campaign,4.6
+PCL10133,Corporate,Male,France,Europe,1959-12-17,Both,0,Word of Mouth,4.3
+PCL10134,Corporate,Female,UK,Europe,1984-03-01,Investment,0,Word of Mouth,
+PCL10135,Corporate,Female,Singapore,Asia Pacific,1984-02-04,Investment,1,Website,3.4
+PCL10136,Corporate,Male,Singapore,Asia Pacific,1992-05-09,Both,0,Agent Referral,4.7
+PCL10137,Individual,Male,Canada,North America,1993-09-11,Investment,1,Website,3.1
+PCL10138,Corporate,Male,UAE,Middle East,1989-07-31,Investment,1,Agent Referral,3.7
+PCL10139,Individual,Male,Singapore,Asia Pacific,1973-06-09,Both,0,Agent Referral,4.8
+PCL10140,Corporate,Male,UAE,Middle East,1971-08-27,Investment,1,Word of Mouth,4.2
+PCL10141,Corporate,Male,UAE,Middle East,1988-01-26,Personal Use,0,Agent Referral,4.3
+PCL10142,Individual,Female,UK,Europe,1979-09-25,Investment,0,Social Media,4.9
+PCL10143,Individual,Male,USA,North America,1998-10-09,Personal Use,0,Email Campaign,2.6
+PCL10144,Individual,Male,Singapore,Asia Pacific,1973-05-10,Investment,0,Social Media,4.7
+PCL10145,Individual,,India,South Asia,2000-08-04,Personal Use,0,Website,3.8
+PCL10146,Individual,Female,UK,Europe,2001-01-16,Personal Use,0,Website,4.1
+PCL10147,Corporate,Non-Binary,UAE,Middle East,1976-01-03,Investment,1,Social Media,3.3
+PCL10148,Individual,Male,India,South Asia,1998-09-09,Personal Use,1,Social Media,2.8
+PCL10149,Corporate,Male,UK,Europe,1975-10-19,Investment,1,Agent Referral,4.5
+PCL10150,Individual,Female,Australia,Asia Pacific,1989-08-26,Personal Use,1,Social Media,3.8
+PCL10151,Corporate,Female,UK,Europe,1976-02-20,Investment,1,Agent Referral,4.0
+PCL10152,Individual,Non-Binary,India,South Asia,1991-05-19,Personal Use,1,Social Media,3.8
+PCL10153,Individual,Male,UAE,Middle East,1962-09-20,Investment,1,Word of Mouth,3.9
+PCL10154,Individual,Female,Singapore,Asia Pacific,1981-09-21,Investment,0,Word of Mouth,4.7
+PCL10155,Individual,Male,Singapore,Asia Pacific,1979-03-05,Investment,0,Agent Referral,
+PCL10156,Individual,Female,Australia,Asia Pacific,1989-06-08,Personal Use,1,Website,3.2
+PCL10157,Individual,Female,Singapore,Asia Pacific,1972-01-13,Personal Use,0,Event/Expo,5.0
+PCL10158,Corporate,Female,UK,Europe,1963-08-16,Investment,0,Social Media,4.4
+PCL10159,Corporate,Female,USA,North America,1984-05-16,Investment,1,Social Media,
+PCL10160,Individual,Female,Canada,North America,1989-04-15,Personal Use,1,Website,4.0
+PCL10161,Individual,Male,India,South Asia,1992-01-30,Personal Use,1,Social Media,3.0
+PCL10162,Corporate,Male,Singapore,Asia Pacific,1978-07-16,Investment,0,Agent Referral,4.3
+PCL10163,Individual,Male,UK,Europe,1997-01-26,Personal Use,1,Website,4.3
+PCL10164,Individual,Female,Australia,Asia Pacific,1996-04-14,Investment,1,Email Campaign,
+PCL10165,Individual,Male,India,South Asia,1996-11-08,Investment,1,Social Media,4.2
+PCL10166,Individual,Male,UK,Europe,2000-04-09,Investment,1,Social Media,3.8
+PCL10167,Individual,Male,Singapore,Asia Pacific,1969-06-17,Investment,0,Agent Referral,4.8
+PCL10168,Individual,Male,China,Asia Pacific,1969-06-25,Investment,0,Agent Referral,5.0
+PCL10169,Individual,Male,Australia,Asia Pacific,1998-03-31,Investment,1,Website,3.5
+PCL10170,Individual,Non-Binary,UAE,Middle East,1960-01-28,Investment,1,Agent Referral,3.8
+PCL10171,Individual,Female,USA,North America,1980-08-25,Investment,0,Agent Referral,4.3
+PCL10172,Individual,Female,USA,North America,1960-03-08,Investment,0,Website,3.8
+PCL10173,Corporate,Male,UAE,Middle East,1972-12-27,Investment,1,Agent Referral,3.9
+PCL10174,Individual,Male,UK,Europe,1991-08-30,Personal Use,1,Agent Referral,3.8
+PCL10175,Individual,Non-Binary,India,South Asia,1999-12-29,Personal Use,1,Website,3.8
+PCL10176,Corporate,Female,UAE,Middle East,1992-03-07,Investment,0,Email Campaign,4.3
+PCL10177,Individual,Male,Australia,Asia Pacific,2000-08-18,Personal Use,1,Website,3.6
+PCL10178,Individual,Male,UK,Europe,1992-03-13,Both,0,Website,4.5
+PCL10179,Individual,Male,Singapore,Asia Pacific,1968-11-07,Investment,0,Agent Referral,4.5
+PCL10180,Corporate,Male,USA,North America,1976-09-06,Investment,1,Social Media,5.0
+PCL10181,Individual,Male,Australia,Asia Pacific,1994-03-04,Personal Use,1,Website,4.0
+PCL10182,Individual,Female,Canada,North America,1994-08-26,Investment,1,Social Media,3.1
+PCL10183,Individual,Male,Singapore,Asia Pacific,1974-06-03,Personal Use,0,Social Media,4.3
+PCL10184,Individual,Male,Canada,North America,1999-10-01,Personal Use,1,Social Media,3.9
+PCL10185,Individual,Male,Australia,Asia Pacific,1999-01-29,Personal Use,1,Social Media,3.5
+PCL10186,Individual,Female,USA,North America,1998-04-21,Personal Use,1,Word of Mouth,4.0
+PCL10187,Corporate,Male,USA,North America,1981-03-29,Investment,1,Agent Referral,4.1
+PCL10188,Corporate,Female,Singapore,Asia Pacific,1985-04-27,Investment,0,Email Campaign,3.9
+PCL10189,Individual,Male,Australia,Asia Pacific,1990-03-10,Both,1,Social Media,3.1
+PCL10190,Individual,Male,USA,North America,1991-03-29,Personal Use,1,Social Media,2.7
+PCL10191,Corporate,Male,Singapore,Asia Pacific,1976-11-02,Personal Use,0,,4.5
+PCL10192,Individual,Male,China,Asia Pacific,1973-05-06,Investment,1,Agent Referral,4.6
+PCL10193,Individual,Male,France,Europe,1982-10-07,Investment,0,Email Campaign,4.7
+PCL10194,Individual,Male,India,South Asia,1995-08-01,Personal Use,1,Word of Mouth,2.9
+PCL10195,Individual,Male,France,Europe,1980-06-22,Investment,0,Agent Referral,4.7
+PCL10196,Corporate,,Singapore,Asia Pacific,1976-02-07,Investment,1,Website,4.4
+PCL10197,Individual,Male,UAE,Middle East,1966-08-09,Investment,1,Agent Referral,3.8
+PCL10198,Individual,Male,India,South Asia,2001-12-25,Personal Use,1,Website,
+PCL10199,Corporate,Male,UK,Europe,1977-11-05,Investment,0,Website,3.9
+PCL10200,Individual,Female,China,Asia Pacific,1987-01-27,Personal Use,0,Social Media,3.6
+PCL10201,Corporate,Male,Germany,Europe,1964-07-19,Investment,0,Word of Mouth,4.1
+PCL10202,Corporate,Male,UAE,Middle East,1965-03-10,Investment,0,,4.2
+PCL10203,Corporate,Female,USA,North America,1968-06-30,Investment,0,Social Media,4.7
+PCL10204,Individual,Male,Singapore,Asia Pacific,1964-08-31,Investment,0,Event/Expo,4.7
+PCL10205,Individual,Female,India,South Asia,1994-07-28,Personal Use,0,Agent Referral,2.8
+PCL10206,Individual,Male,UK,Europe,1980-08-24,Investment,0,Email Campaign,3.7
+PCL10207,Individual,Male,Canada,North America,1992-06-30,Personal Use,1,Social Media,3.9
+PCL10208,Corporate,Male,China,Asia Pacific,1975-10-07,Investment,0,Social Media,4.5
+PCL10209,Individual,Male,Australia,Asia Pacific,1994-02-09,Personal Use,0,Agent Referral,3.9
+PCL10210,Corporate,Male,Singapore,Asia Pacific,1965-06-04,Investment,1,Event/Expo,5.0
+PCL10211,Individual,Male,Australia,Asia Pacific,1992-03-10,Personal Use,1,Email Campaign,3.9
+PCL10212,Individual,Male,UAE,Middle East,1982-02-22,Investment,0,Event/Expo,4.8
+PCL10213,Corporate,Male,Germany,Europe,1976-03-02,Investment,1,Website,4.4
+PCL10214,Individual,Male,UK,Europe,1993-05-03,Personal Use,0,Website,4.0
+PCL10215,Individual,Male,UAE,Middle East,1961-12-30,Investment,0,Email Campaign,4.5
+PCL10216,Corporate,Male,Singapore,Asia Pacific,1974-09-09,Investment,1,Agent Referral,4.6
+PCL10217,Corporate,Male,USA,North America,1965-06-01,Investment,0,Agent Referral,3.5
+PCL10218,Individual,Female,UK,Europe,1987-11-06,Investment,0,Social Media,4.1
+PCL10219,Individual,Female,Australia,Asia Pacific,2000-01-31,Personal Use,1,,3.3
+PCL10220,Corporate,Female,USA,North America,1985-09-19,Investment,0,Word of Mouth,4.2
+PCL10221,Corporate,Female,UK,Europe,1964-04-18,Investment,0,Agent Referral,5.0
+PCL10222,Corporate,Female,UK,Europe,1988-06-14,Investment,0,Website,3.0
+PCL10223,Individual,Male,UK,Europe,1990-05-19,Personal Use,1,Website,4.0
+PCL10224,Individual,Male,UAE,Middle East,1960-02-06,Personal Use,0,Agent Referral,4.1
+PCL10225,Individual,Female,Singapore,Asia Pacific,1973-11-18,Investment,0,Website,4.0
+PCL10226,Individual,Female,Singapore,Asia Pacific,1972-02-27,Both,0,Event/Expo,
+PCL10227,Corporate,Male,UAE,Middle East,1981-01-11,Investment,1,Agent Referral,3.9
+PCL10228,Corporate,Male,Germany,Europe,1990-10-01,Investment,1,,3.4
+PCL10229,Corporate,Male,UK,Europe,1980-01-01,Investment,0,Agent Referral,3.5
+PCL10230,Individual,Male,UK,Europe,1958-11-01,Both,1,Agent Referral,4.8
+PCL10231,Individual,Male,Singapore,Asia Pacific,1971-10-18,Investment,0,Social Media,3.8
+PCL10232,Individual,Male,France,Europe,1970-01-01,Both,0,Agent Referral,4.7
+PCL10233,Individual,Male,Singapore,Asia Pacific,1971-05-22,Investment,0,,4.2
+PCL10234,Individual,Male,USA,North America,1991-06-18,Personal Use,1,Social Media,3.2
+PCL10235,Individual,Female,India,South Asia,1992-12-21,Personal Use,1,Event/Expo,4.9
+PCL10236,Individual,Male,Canada,North America,1993-05-09,Investment,1,,4.0
+PCL10237,Individual,Male,Australia,Asia Pacific,1999-11-06,Personal Use,1,Website,
+PCL10238,Individual,Female,UK,Europe,1993-01-05,Personal Use,1,Social Media,
+PCL10239,Individual,Female,India,South Asia,1998-09-04,Investment,1,Word of Mouth,3.2
+PCL10240,Corporate,Male,UAE,Middle East,1966-05-15,Investment,1,Agent Referral,4.3
+PCL10241,Corporate,Male,Germany,Europe,1968-10-09,Investment,0,Website,3.5
+PCL10242,Individual,Female,India,South Asia,2001-06-02,Personal Use,1,Email Campaign,3.5
+PCL10243,Individual,Female,UK,Europe,2000-11-12,Both,1,Word of Mouth,3.9
+PCL10244,Individual,Male,USA,North America,1996-08-01,Personal Use,1,Word of Mouth,4.1
+PCL10245,Individual,Male,UAE,Middle East,1966-07-08,Investment,0,Agent Referral,3.6
+PCL10246,Corporate,Male,Singapore,Asia Pacific,1984-09-20,Both,1,Social Media,3.7
+PCL10247,Individual,,Canada,North America,1994-05-04,Personal Use,1,Social Media,3.3
+PCL10248,Individual,Female,UK,Europe,1996-12-21,Personal Use,0,Social Media,3.2
+PCL10249,Corporate,Male,UK,Europe,1958-11-20,Personal Use,0,Website,5.0
+PCL10250,Individual,Male,UK,Europe,1968-07-19,Personal Use,0,Event/Expo,4.7
+PCL10251,Individual,Male,USA,North America,1972-07-11,Investment,0,Agent Referral,4.2
+PCL10252,Corporate,Male,UK,Europe,1987-11-12,Investment,0,Event/Expo,4.4
+PCL10253,Individual,Male,China,Asia Pacific,1984-07-13,Investment,1,Agent Referral,5.0
+PCL10254,Individual,Female,Canada,North America,1998-06-23,Investment,1,,4.2
+PCL10255,Individual,Male,Canada,North America,2000-09-09,Personal Use,0,Email Campaign,2.7
+PCL10256,Individual,Male,UAE,Middle East,1976-03-05,Investment,0,Event/Expo,4.5
+PCL10257,Individual,Female,USA,North America,1997-11-02,Both,0,Word of Mouth,4.4
+PCL10258,Corporate,Non-Binary,UK,Europe,1971-04-07,Investment,0,Agent Referral,4.4
+PCL10259,Individual,Female,Australia,Asia Pacific,1995-11-24,Personal Use,1,Social Media,3.9
+PCL10260,Individual,Male,UAE,Middle East,1973-11-26,Investment,0,,4.6
+PCL10261,Corporate,Male,UAE,Middle East,1975-11-01,Investment,0,Website,3.4
+PCL10262,Individual,Male,Singapore,Asia Pacific,1972-11-25,Investment,0,Email Campaign,4.6
+PCL10263,Individual,Female,USA,North America,1988-07-06,Personal Use,1,Agent Referral,2.6
+PCL10264,Corporate,Male,UK,Europe,1966-06-26,Investment,0,Agent Referral,3.7
+PCL10265,Individual,Male,UK,Europe,1978-01-14,Personal Use,1,Agent Referral,4.5
+PCL10266,Individual,Female,Canada,North America,1991-06-16,Personal Use,1,Agent Referral,2.9
+PCL10267,Corporate,Female,UK,Europe,1970-06-14,Investment,1,Website,4.7
+PCL10268,Individual,,UK,Europe,1990-09-06,Investment,1,Social Media,2.7
+PCL10269,Individual,Male,China,Asia Pacific,1962-11-13,Investment,0,Social Media,4.0
+PCL10270,Individual,Male,Australia,Asia Pacific,1989-05-15,Personal Use,0,Social Media,3.7
+PCL10271,Corporate,Male,USA,North America,1979-04-02,Investment,0,Agent Referral,4.9
+PCL10272,Individual,Male,India,South Asia,2000-06-20,Personal Use,1,Website,2.7
+PCL10273,Individual,Non-Binary,France,Europe,1955-01-21,Investment,0,Word of Mouth,4.9
+PCL10274,Corporate,Male,UK,Europe,1953-05-28,Investment,1,Event/Expo,4.6
+PCL10275,Individual,Male,Singapore,Asia Pacific,1978-04-26,Both,0,,4.3
+PCL10276,Corporate,Male,UK,Europe,1969-08-07,Personal Use,1,Email Campaign,4.1
+PCL10277,Individual,,Canada,North America,1999-06-27,Personal Use,1,Social Media,3.7
+PCL10278,Corporate,Male,USA,North America,1962-05-20,Both,1,Agent Referral,3.9
+PCL10279,Corporate,Male,China,Asia Pacific,1964-10-24,Both,0,Social Media,4.2
+PCL10280,Individual,Male,UAE,Middle East,1963-02-14,Both,0,Event/Expo,4.0
+PCL10281,Individual,Female,UK,Europe,1992-09-28,Personal Use,1,Email Campaign,3.7
+PCL10282,Individual,Male,India,South Asia,1992-06-08,Personal Use,1,Website,4.0
+PCL10283,Individual,Female,India,South Asia,1994-11-13,Both,1,Website,4.6
+PCL10284,Corporate,Male,Singapore,Asia Pacific,1983-11-30,Investment,0,Word of Mouth,3.3
+PCL10285,Individual,Non-Binary,USA,North America,1989-07-08,Personal Use,1,Website,4.9
+PCL10286,Individual,Female,Canada,North America,1993-09-11,Personal Use,1,Website,2.4
+PCL10287,Individual,Male,Singapore,Asia Pacific,1962-09-02,Investment,0,Social Media,4.1
+PCL10288,Corporate,Male,UAE,Middle East,1993-05-02,Investment,0,Event/Expo,4.2
+PCL10289,Corporate,,Singapore,Asia Pacific,1961-11-30,Investment,1,Agent Referral,4.3
+PCL10290,Corporate,Male,Singapore,Asia Pacific,1970-01-31,Both,0,Word of Mouth,3.6
+PCL10291,Corporate,Male,Germany,Europe,1972-12-17,Investment,0,Agent Referral,3.8
+PCL10292,Corporate,Male,Germany,Europe,1984-02-05,Both,0,Agent Referral,3.7
+PCL10293,Corporate,Male,USA,North America,1987-03-09,Investment,1,Website,3.6
+PCL10294,Individual,Female,Singapore,Asia Pacific,1977-06-25,Personal Use,0,Website,4.6
+PCL10295,Corporate,Male,Singapore,Asia Pacific,1978-03-23,Both,1,Agent Referral,4.1
+PCL10296,Individual,,China,Asia Pacific,1987-07-05,Both,0,Website,3.9
+PCL10297,Corporate,Female,UAE,Middle East,1973-08-25,Personal Use,0,Agent Referral,4.9
+PCL10298,Individual,Female,Singapore,Asia Pacific,1961-05-15,Investment,0,Website,4.4
+PCL10299,Individual,Female,France,Europe,1959-12-31,Investment,0,Social Media,4.8
+PCL10300,Individual,Male,UAE,Middle East,1979-09-16,Personal Use,0,Event/Expo,
+PCL10301,Individual,Male,USA,North America,1993-02-11,Personal Use,1,Word of Mouth,3.1
+PCL10302,Individual,Female,USA,North America,1985-05-30,Investment,0,Agent Referral,3.9
+PCL10303,Corporate,Male,USA,North America,1993-08-07,Investment,0,Website,
+PCL10304,Corporate,Male,USA,North America,1989-09-29,Investment,0,Word of Mouth,4.2
+PCL10305,Individual,Male,UAE,Middle East,1980-09-10,Both,0,Website,4.6
+PCL10306,Corporate,,Germany,Europe,1979-12-01,Both,0,Social Media,4.0
+PCL10307,Individual,Male,Singapore,Asia Pacific,1981-09-27,Personal Use,1,Agent Referral,4.8
+PCL10308,Individual,Male,Australia,Asia Pacific,1998-11-17,Personal Use,1,Event/Expo,3.2
+PCL10309,Corporate,Male,USA,North America,1990-08-12,Investment,1,,4.2
+PCL10310,Individual,Male,Australia,Asia Pacific,1995-11-20,Both,1,Word of Mouth,3.5
+PCL10311,Corporate,Male,Singapore,Asia Pacific,1967-09-29,Investment,0,Event/Expo,3.8
+PCL10312,Corporate,Male,USA,North America,1982-01-01,Investment,0,Agent Referral,4.4
+PCL10313,Corporate,Male,Singapore,Asia Pacific,1972-11-18,Investment,0,Social Media,4.6
+PCL10314,Corporate,Male,USA,North America,1975-09-20,Investment,0,Agent Referral,4.3
+PCL10315,Individual,Male,UAE,Middle East,1975-12-08,Investment,0,Agent Referral,4.9
+PCL10316,Individual,Male,India,South Asia,1990-05-01,Personal Use,1,Email Campaign,3.6
+PCL10317,Individual,Male,USA,North America,1976-08-24,Investment,0,Social Media,4.5
+PCL10318,Individual,Female,Canada,North America,1990-11-24,Personal Use,1,Email Campaign,3.4
+PCL10319,Individual,Male,USA,North America,1993-06-30,Personal Use,0,Social Media,3.8
+PCL10320,Individual,Male,UK,Europe,1970-07-21,Investment,0,Word of Mouth,4.6
+PCL10321,Individual,Male,USA,North America,1991-01-02,Personal Use,0,Agent Referral,3.7
+PCL10322,Individual,Female,USA,North America,1975-01-25,Investment,0,Agent Referral,4.8
+PCL10323,Individual,Female,Australia,Asia Pacific,1997-04-25,Personal Use,1,Social Media,3.1
+PCL10324,Individual,Female,UK,Europe,1990-10-26,Personal Use,0,Word of Mouth,4.9
+PCL10325,Individual,Male,UK,Europe,1962-03-16,Investment,1,Word of Mouth,3.7
+PCL10326,Individual,Male,Canada,North America,2001-03-11,Personal Use,1,Event/Expo,2.9
+PCL10327,Corporate,Female,Germany,Europe,1989-02-12,Investment,1,Website,4.5
+PCL10328,Corporate,Male,Germany,Europe,1965-01-04,Investment,1,Website,4.3
+PCL10329,Individual,Male,UK,Europe,1990-07-25,Both,1,Social Media,4.0
+PCL10330,Corporate,Male,UAE,Middle East,1967-08-15,Investment,0,Agent Referral,4.2
+PCL10331,Corporate,Male,UK,Europe,1990-03-04,Investment,0,Agent Referral,3.9
+PCL10332,Individual,Male,Singapore,Asia Pacific,1984-08-24,Investment,1,Website,3.8
+PCL10333,Individual,Male,Canada,North America,1994-04-28,Personal Use,1,Word of Mouth,3.6
+PCL10334,Corporate,Male,UK,Europe,1979-03-06,Both,1,Website,3.6
+PCL10335,Individual,Female,Canada,North America,1992-04-28,Personal Use,1,Social Media,4.2
+PCL10336,Individual,Male,Australia,Asia Pacific,1997-03-14,Personal Use,1,Agent Referral,3.5
+PCL10337,Individual,Male,UAE,Middle East,1983-11-30,Personal Use,0,Agent Referral,3.8
+PCL10338,Individual,Male,USA,North America,1973-06-02,Investment,0,Website,4.0
+PCL10339,Individual,Male,Canada,North America,2000-02-12,Personal Use,1,Website,3.8
+PCL10340,Corporate,Male,Germany,Europe,1971-02-09,Investment,0,Agent Referral,3.6
+PCL10341,Individual,Female,Australia,Asia Pacific,1998-02-17,Investment,1,Social Media,3.1
+PCL10342,Individual,Female,Canada,North America,1993-12-18,Personal Use,0,Word of Mouth,3.7
+PCL10343,Individual,Male,France,Europe,1953-04-25,Both,1,Website,4.7
+PCL10344,Individual,Female,Canada,North America,1995-06-20,Personal Use,0,Social Media,3.3
+PCL10345,Individual,Female,Singapore,Asia Pacific,1964-05-14,Investment,0,Word of Mouth,4.0
+PCL10346,Individual,Male,Australia,Asia Pacific,2001-01-31,Investment,1,Word of Mouth,3.7
+PCL10347,Corporate,Female,Singapore,Asia Pacific,1982-12-02,Investment,1,,3.2
+PCL10348,Individual,,India,South Asia,1999-05-21,Personal Use,1,Word of Mouth,2.8
+PCL10349,Corporate,Female,UK,Europe,1966-08-25,Investment,1,Website,3.5
+PCL10350,Corporate,Female,UK,Europe,1968-06-13,Investment,1,Word of Mouth,3.8
+PCL10351,Individual,Male,UK,Europe,1989-03-04,Personal Use,0,Email Campaign,3.8
+PCL10352,Corporate,Female,China,Asia Pacific,1986-05-14,Investment,0,Email Campaign,4.9
+PCL10353,Individual,Male,USA,North America,1953-09-11,Investment,0,Agent Referral,4.9
+PCL10354,Individual,Male,USA,North America,1999-12-06,Personal Use,1,Agent Referral,3.5
+PCL10355,Individual,Male,UK,Europe,2001-12-17,Personal Use,1,Website,3.6
+PCL10356,Individual,Male,UAE,Middle East,1960-01-21,Investment,0,Agent Referral,4.3
+PCL10357,Individual,Male,Canada,North America,1989-09-28,Personal Use,1,Social Media,
+PCL10358,Individual,Female,Australia,Asia Pacific,2000-12-26,Personal Use,1,Event/Expo,
+PCL10359,Individual,,USA,North America,1969-11-01,Both,0,,4.4
+PCL10360,Corporate,,Singapore,Asia Pacific,1972-11-09,Investment,1,Event/Expo,3.8
+PCL10361,Corporate,Female,UK,Europe,1978-07-10,Investment,0,Website,4.5
+PCL10362,Individual,,India,South Asia,1996-12-11,Personal Use,0,Website,4.5
+PCL10363,Individual,Non-Binary,Canada,North America,1992-07-18,Investment,1,Word of Mouth,3.5
+PCL10364,Corporate,Male,Singapore,Asia Pacific,1979-12-20,Investment,0,Website,
+PCL10365,Individual,Male,UK,Europe,1998-10-24,Investment,1,Word of Mouth,4.0
+PCL10366,Individual,Male,China,Asia Pacific,1982-03-27,Investment,0,Word of Mouth,
+PCL10367,Individual,Female,Singapore,Asia Pacific,1957-08-01,Both,0,Agent Referral,4.7
+PCL10368,Corporate,Male,Germany,Europe,1990-03-30,Both,0,Agent Referral,3.9
+PCL10369,Corporate,Female,China,Asia Pacific,1959-06-29,Investment,1,Website,4.2
+PCL10370,Individual,Male,USA,North America,1973-04-17,Investment,0,Agent Referral,4.4
+PCL10371,Individual,Female,India,South Asia,2001-09-30,Personal Use,1,Social Media,3.6
+PCL10372,Individual,Female,UK,Europe,1962-11-25,Both,0,Agent Referral,4.7
+PCL10373,Individual,Male,UAE,Middle East,1966-03-06,Investment,0,Social Media,5.0
+PCL10374,Individual,Female,Australia,Asia Pacific,1989-12-16,Personal Use,1,Agent Referral,4.2
+PCL10375,Corporate,Non-Binary,Germany,Europe,1987-01-20,Investment,0,Event/Expo,5.0
+PCL10376,Individual,Female,Canada,North America,1995-01-23,Personal Use,1,Website,3.1
+PCL10377,Corporate,Male,UK,Europe,1966-09-17,Investment,0,Agent Referral,4.3
+PCL10378,Individual,Non-Binary,Singapore,Asia Pacific,1965-07-26,Investment,1,Agent Referral,4.3
+PCL10379,Individual,Male,UK,Europe,1999-05-15,Personal Use,0,Word of Mouth,4.9
+PCL10380,Corporate,Male,USA,North America,1968-02-27,Investment,0,Website,3.5
+PCL10381,Corporate,Male,Singapore,Asia Pacific,1977-07-12,Investment,0,Agent Referral,3.5
+PCL10382,Corporate,Male,UAE,Middle East,1988-06-22,Investment,0,Word of Mouth,3.9
+PCL10383,Individual,Male,USA,North America,1959-08-12,Both,0,Email Campaign,3.1
+PCL10384,Individual,Female,UK,Europe,1989-03-13,Personal Use,1,Social Media,3.3
+PCL10385,Individual,Female,Australia,Asia Pacific,2000-12-26,Personal Use,0,Social Media,3.1
+PCL10386,Corporate,Male,UAE,Middle East,1963-07-17,Both,0,Agent Referral,4.6
+PCL10387,Individual,Male,Singapore,Asia Pacific,1966-11-23,Personal Use,1,Agent Referral,4.4
+PCL10388,Individual,Female,USA,North America,1982-12-16,Investment,0,Agent Referral,5.0
+PCL10389,Corporate,Female,UK,Europe,1972-02-24,Investment,0,Agent Referral,4.7
+PCL10390,Individual,Male,UK,Europe,1977-08-23,Investment,0,Website,4.4
+PCL10391,Corporate,Male,USA,North America,1977-04-25,Investment,0,Word of Mouth,3.5
+PCL10392,Individual,,India,South Asia,1989-04-13,Personal Use,1,Website,3.9
+PCL10393,Individual,Female,Singapore,Asia Pacific,1974-05-23,Investment,0,Word of Mouth,3.5
+PCL10394,Individual,Female,UK,Europe,1999-07-29,Personal Use,1,Social Media,4.7
+PCL10395,Individual,Female,Singapore,Asia Pacific,1968-10-02,Investment,0,Agent Referral,4.8
+PCL10396,Individual,Male,UK,Europe,2001-02-10,Personal Use,0,Word of Mouth,3.3
+PCL10397,Individual,Male,UK,Europe,1975-08-15,Investment,1,Agent Referral,3.3
+PCL10398,Individual,Male,Singapore,Asia Pacific,1968-04-19,Investment,0,Word of Mouth,4.9
+PCL10399,Individual,Male,Singapore,Asia Pacific,1971-01-21,Investment,1,Agent Referral,4.1
+PCL10400,Individual,Male,India,South Asia,2000-07-27,Personal Use,1,Word of Mouth,4.3
+PCL10401,Corporate,Male,USA,North America,1968-05-07,Investment,1,Word of Mouth,3.4
+PCL10402,Individual,Male,China,Asia Pacific,1973-02-23,Investment,0,Agent Referral,3.9
+PCL10403,Individual,Male,Singapore,Asia Pacific,1959-12-28,Investment,0,Website,4.2
+PCL10404,Individual,Male,Canada,North America,1992-08-12,Personal Use,1,Social Media,
+PCL10405,Individual,Male,China,Asia Pacific,1972-12-01,Both,0,Social Media,4.0
+PCL10406,Individual,Male,Canada,North America,2001-06-07,Personal Use,1,,4.0
+PCL10407,Individual,Female,USA,North America,1991-06-09,Investment,1,Social Media,3.0
+PCL10408,Individual,Female,Australia,Asia Pacific,1996-01-15,Both,1,Social Media,3.5
+PCL10409,Individual,Non-Binary,India,South Asia,1993-04-22,Personal Use,1,Website,3.7
+PCL10410,Individual,Female,USA,North America,2001-05-20,Personal Use,1,Word of Mouth,3.9
+PCL10411,Corporate,Male,Germany,Europe,1971-12-11,Both,0,Website,
+PCL10412,Individual,Male,USA,North America,1990-03-18,Personal Use,0,Social Media,2.9
+PCL10413,Individual,Female,UK,Europe,1994-10-05,Both,1,Social Media,2.7
+PCL10414,Individual,,Singapore,Asia Pacific,1985-10-09,Both,1,Word of Mouth,4.8
+PCL10415,Individual,Non-Binary,Canada,North America,1992-03-21,Personal Use,1,Social Media,3.8
+PCL10416,Corporate,Male,Singapore,Asia Pacific,1966-06-29,Investment,0,Email Campaign,3.5
+PCL10417,Corporate,Female,UK,Europe,1980-10-23,Investment,1,Agent Referral,4.7
+PCL10418,Corporate,Non-Binary,UAE,Middle East,1987-07-29,Both,0,Email Campaign,4.3
+PCL10419,Corporate,Female,UK,Europe,1982-09-19,Both,0,Website,4.8
+PCL10420,Individual,Female,India,South Asia,2000-01-11,Personal Use,1,Social Media,3.6
+PCL10421,Individual,Male,UK,Europe,1979-03-08,Investment,0,Social Media,5.0
+PCL10422,Corporate,Female,USA,North America,1971-11-27,Investment,1,Email Campaign,4.8
+PCL10423,Individual,Male,UK,Europe,1953-03-16,Investment,0,Event/Expo,4.5
+PCL10424,Individual,Non-Binary,USA,North America,1985-09-12,Personal Use,0,Agent Referral,4.7
+PCL10425,Individual,,Canada,North America,1994-06-09,Personal Use,0,Email Campaign,4.0
+PCL10426,Individual,Female,Australia,Asia Pacific,1992-04-12,Personal Use,1,Agent Referral,4.4
+PCL10427,Individual,Female,UAE,Middle East,1964-10-18,Both,0,Website,3.7
+PCL10428,Individual,Male,UK,Europe,1986-07-31,Investment,0,Website,4.5
+PCL10429,Individual,Male,Canada,North America,1999-11-04,Investment,1,Website,4.2
+PCL10430,Corporate,,Singapore,Asia Pacific,1967-11-26,Both,0,Social Media,3.3
+PCL10431,Individual,Female,UK,Europe,1993-09-24,Investment,1,Social Media,2.9
+PCL10432,Individual,Male,UAE,Middle East,1959-02-01,Investment,0,Agent Referral,3.2
+PCL10433,Corporate,Male,UK,Europe,1971-08-30,Investment,1,Agent Referral,4.1
+PCL10434,Corporate,Male,France,Europe,1970-08-16,Personal Use,1,Website,4.8
+PCL10435,Individual,Male,UAE,Middle East,1983-08-19,Both,1,Website,5.0
+PCL10436,Individual,Male,France,Europe,1965-01-14,Both,1,Word of Mouth,4.6
+PCL10437,Individual,Male,USA,North America,1986-01-08,Personal Use,0,Website,5.0
+PCL10438,Individual,Female,China,Asia Pacific,1961-01-28,Investment,0,Agent Referral,3.5
+PCL10439,Individual,Female,Canada,North America,1999-10-09,Investment,0,,2.6
+PCL10440,Corporate,Female,Singapore,Asia Pacific,1972-03-07,Both,1,Event/Expo,4.6
+PCL10441,Individual,Male,Canada,North America,1993-01-03,Personal Use,1,Social Media,3.8
+PCL10442,Corporate,Male,UK,Europe,1973-11-14,Investment,0,Agent Referral,4.2
+PCL10443,Individual,Non-Binary,UK,Europe,1973-10-21,Both,1,Word of Mouth,4.0
+PCL10444,Corporate,Male,USA,North America,1969-03-18,Investment,1,Website,4.2
+PCL10445,Corporate,Male,USA,North America,1981-11-23,Personal Use,1,Word of Mouth,3.5
+PCL10446,Individual,Male,China,Asia Pacific,1980-01-09,Personal Use,0,Website,4.5
+PCL10447,Individual,Male,USA,North America,1963-03-17,Investment,0,Agent Referral,4.7
+PCL10448,Individual,Male,India,South Asia,1991-05-17,Personal Use,1,Website,
+PCL10449,Individual,Female,UK,Europe,1999-12-28,Personal Use,1,Social Media,3.3
+PCL10450,Individual,Male,Canada,North America,1997-01-19,Investment,1,Word of Mouth,3.0
+PCL10451,Corporate,Female,UK,Europe,1993-08-16,Investment,0,Social Media,3.9
+PCL10452,Individual,Male,USA,North America,1995-03-02,Personal Use,1,Social Media,4.2
+PCL10453,Corporate,Male,Germany,Europe,1973-02-01,Investment,0,Agent Referral,3.4
+PCL10454,Individual,Female,Australia,Asia Pacific,1993-08-16,Personal Use,1,Social Media,3.9
+PCL10455,Individual,Male,Australia,Asia Pacific,1995-10-26,Personal Use,1,Social Media,3.3
+PCL10456,Corporate,Male,Germany,Europe,1987-04-19,Investment,1,Event/Expo,3.5
+PCL10457,Individual,Female,USA,North America,1994-11-06,Personal Use,1,Word of Mouth,3.5
+PCL10458,Corporate,Male,USA,North America,1976-08-09,Investment,1,Agent Referral,3.4
+PCL10459,Corporate,Female,UAE,Middle East,1984-01-18,Investment,0,Agent Referral,3.6
+PCL10460,Corporate,Female,Singapore,Asia Pacific,1964-07-10,Both,1,Website,3.3
+PCL10461,Individual,Male,USA,North America,1975-10-26,Investment,0,Word of Mouth,5.0
+PCL10462,Individual,,UK,Europe,1969-03-02,Investment,0,Event/Expo,4.6
+PCL10463,Individual,Female,Australia,Asia Pacific,2000-06-02,Personal Use,1,Website,3.2
+PCL10464,Individual,Male,USA,North America,2000-10-21,Personal Use,1,Agent Referral,3.7
+PCL10465,Individual,Female,USA,North America,1963-07-04,Investment,0,Website,4.6
+PCL10466,Corporate,Male,Singapore,Asia Pacific,1988-10-24,Investment,0,Agent Referral,4.1
+PCL10467,Individual,Male,USA,North America,2000-01-16,Personal Use,0,Word of Mouth,4.0
+PCL10468,Corporate,Male,USA,North America,1980-01-30,Investment,1,Agent Referral,4.6
+PCL10469,Corporate,Male,USA,North America,1993-11-02,Both,1,Website,3.6
+PCL10470,Corporate,Male,UK,Europe,1971-06-12,Investment,1,Agent Referral,3.6
+PCL10471,Individual,Male,USA,North America,1990-05-07,Investment,0,Email Campaign,3.4
+PCL10472,Individual,Non-Binary,UK,Europe,1991-01-09,Personal Use,1,Social Media,2.2
+PCL10473,Individual,Male,USA,North America,1996-12-26,Personal Use,1,Word of Mouth,2.7
+PCL10474,Corporate,Male,UK,Europe,1964-11-03,Investment,0,Website,4.6
+PCL10475,Corporate,Male,Singapore,Asia Pacific,1991-11-15,Both,0,,4.7
+PCL10476,Corporate,Male,USA,North America,1982-09-08,Investment,0,Agent Referral,3.8
+PCL10477,Individual,Male,USA,North America,1999-10-02,Personal Use,1,,3.9
+PCL10478,Corporate,,Germany,Europe,1971-01-28,Investment,1,Agent Referral,4.1
+PCL10479,Corporate,Male,USA,North America,1982-03-24,Investment,1,Agent Referral,
+PCL10480,Individual,Female,USA,North America,1953-02-27,Investment,0,Website,4.9
+PCL10481,Individual,Male,UK,Europe,1961-11-12,Investment,0,Agent Referral,4.6
+PCL10482,Corporate,,UAE,Middle East,1968-07-15,Investment,1,Event/Expo,3.7
+PCL10483,Individual,,UK,Europe,1967-11-15,Investment,0,Event/Expo,4.1
+PCL10484,Individual,Male,UK,Europe,1977-10-27,Investment,1,Event/Expo,4.7
+PCL10485,Corporate,Male,UK,Europe,1989-11-08,Investment,1,Email Campaign,3.5
+PCL10486,Individual,,UK,Europe,1993-05-14,Personal Use,1,Email Campaign,2.7
+PCL10487,Corporate,Male,Singapore,Asia Pacific,1991-05-24,Investment,1,Word of Mouth,3.6
+PCL10488,Individual,Male,USA,North America,1956-08-10,Both,0,Website,4.3
+PCL10489,Individual,Female,UK,Europe,1999-02-01,Personal Use,1,Event/Expo,4.6
+PCL10490,Individual,Male,Canada,North America,1994-12-20,Investment,1,,4.1
+PCL10491,Corporate,Female,China,Asia Pacific,1973-11-07,Investment,0,Email Campaign,4.2
+PCL10492,Individual,Male,Australia,Asia Pacific,1993-05-21,Investment,1,Social Media,4.5
+PCL10493,Corporate,Male,China,Asia Pacific,1967-12-23,Investment,0,Event/Expo,4.2
+PCL10494,Individual,Male,USA,North America,1974-01-15,Investment,0,Email Campaign,4.3
+PCL10495,Individual,Female,Canada,North America,1991-12-20,Personal Use,1,Website,4.5
+PCL10496,Individual,Male,USA,North America,1970-07-13,Investment,0,Website,4.5
+PCL10497,Individual,Male,China,Asia Pacific,1966-03-23,Investment,0,Website,3.7
+PCL10498,Individual,Male,Canada,North America,1991-10-29,Both,1,Social Media,3.5
+PCL10499,Individual,Male,Australia,Asia Pacific,1999-10-31,Personal Use,1,Agent Referral,3.1
+PCL10500,Corporate,Female,UK,Europe,1969-06-15,Investment,0,Website,3.2
+PCL10501,Individual,Female,India,South Asia,1992-11-02,Investment,0,Social Media,4.2
+PCL10502,Individual,Female,China,Asia Pacific,1980-06-23,Investment,1,Agent Referral,5.0
+PCL10503,Corporate,Male,USA,North America,1988-06-30,Investment,0,Website,
+PCL10504,Corporate,Non-Binary,Singapore,Asia Pacific,1993-10-29,Investment,0,Website,4.2
+PCL10505,Individual,Female,India,South Asia,1998-01-16,Personal Use,1,Website,3.2
+PCL10506,Corporate,Male,UK,Europe,1979-08-02,Investment,0,Agent Referral,3.7
+PCL10507,Individual,Male,Canada,North America,1993-02-03,Personal Use,1,Website,3.2
+PCL10508,Individual,Female,UK,Europe,1970-08-15,Investment,0,Word of Mouth,4.3
+PCL10509,Corporate,Male,Singapore,Asia Pacific,1956-01-12,Personal Use,1,Word of Mouth,4.6
+PCL10510,Corporate,Non-Binary,Germany,Europe,1986-01-17,Both,0,,3.5
+PCL10511,Individual,Female,UK,Europe,1992-08-27,Personal Use,1,Website,3.8
+PCL10512,Corporate,Male,UAE,Middle East,1992-11-20,Investment,1,Word of Mouth,3.9
+PCL10513,Individual,Male,India,South Asia,1995-08-04,Personal Use,0,Word of Mouth,3.5
+PCL10514,Corporate,Female,UK,Europe,1992-07-28,Personal Use,1,Agent Referral,3.4
+PCL10515,Individual,Female,Canada,North America,1989-06-06,Investment,1,,3.3
+PCL10516,Individual,Female,Australia,Asia Pacific,1993-06-17,Personal Use,1,Social Media,4.1
+PCL10517,Individual,Male,UK,Europe,1992-01-30,Both,0,Website,3.9
+PCL10518,Corporate,Non-Binary,UK,Europe,1970-11-01,Investment,0,Word of Mouth,4.3
+PCL10519,Individual,Male,India,South Asia,1992-05-28,Personal Use,0,Website,3.7
+PCL10520,Individual,Female,UK,Europe,1982-01-30,Investment,0,Agent Referral,4.6
+PCL10521,Individual,Male,UK,Europe,1963-05-04,Personal Use,0,Word of Mouth,3.4
+PCL10522,Individual,Male,India,South Asia,2000-06-27,Personal Use,1,Social Media,3.9
+PCL10523,Corporate,Male,UK,Europe,1984-06-14,Investment,0,Social Media,3.6
+PCL10524,Corporate,Male,Germany,Europe,1968-11-04,Investment,0,,4.2
+PCL10525,Individual,Female,UAE,Middle East,1973-02-03,Investment,0,Word of Mouth,4.4
+PCL10526,Individual,Female,UK,Europe,1982-12-03,Both,0,Agent Referral,4.1
+PCL10527,Individual,Male,UK,Europe,1969-08-29,Investment,0,,4.1
+PCL10528,Individual,Male,India,South Asia,2000-07-19,Personal Use,1,Website,3.6
+PCL10529,Corporate,Female,Singapore,Asia Pacific,1969-07-03,Investment,0,,4.3
+PCL10530,Corporate,Male,USA,North America,1990-02-05,Investment,0,Agent Referral,3.4
+PCL10531,Corporate,Male,Singapore,Asia Pacific,1971-08-15,Investment,0,Agent Referral,4.5
+PCL10532,Individual,,Canada,North America,2000-08-06,Personal Use,0,,2.6
+PCL10533,Corporate,Male,UAE,Middle East,1981-01-08,Investment,1,Agent Referral,3.9
+PCL10534,Corporate,Male,Germany,Europe,1964-05-20,Investment,0,Event/Expo,3.3
+PCL10535,Individual,Male,Singapore,Asia Pacific,1960-08-01,Investment,0,Word of Mouth,3.9
+PCL10536,Corporate,Male,UK,Europe,1963-05-03,Investment,1,Social Media,4.2
+PCL10537,Individual,Female,Australia,Asia Pacific,1994-04-22,Personal Use,0,Social Media,3.1
+PCL10538,Individual,Male,China,Asia Pacific,1963-07-31,Investment,0,Agent Referral,4.0
+PCL10539,Individual,Male,Singapore,Asia Pacific,1957-12-26,Investment,0,Social Media,
+PCL10540,Individual,Male,UK,Europe,2000-06-14,Personal Use,1,Social Media,3.3
+PCL10541,Individual,Male,UK,Europe,1958-08-08,Investment,0,Word of Mouth,4.9
+PCL10542,Individual,Female,UK,Europe,1992-03-27,Both,0,Social Media,2.9
+PCL10543,Individual,Male,UK,Europe,1975-04-29,Investment,1,Agent Referral,4.5
+PCL10544,Individual,Female,India,South Asia,1998-11-17,Personal Use,1,Word of Mouth,4.5
+PCL10545,Individual,Male,USA,North America,1961-04-12,Both,0,Social Media,3.9
+PCL10546,Corporate,Male,UAE,Middle East,1982-05-02,Investment,1,Agent Referral,3.5
+PCL10547,Individual,Male,Australia,Asia Pacific,1995-06-29,Personal Use,1,Agent Referral,3.9
+PCL10548,Individual,Female,China,Asia Pacific,1961-06-25,Investment,0,Website,4.1
+PCL10549,Corporate,Male,UAE,Middle East,1987-06-19,Investment,0,Website,4.1
+PCL10550,Corporate,Male,Singapore,Asia Pacific,1982-03-01,Both,0,Word of Mouth,3.6
+PCL10551,Individual,Male,India,South Asia,1991-10-27,Personal Use,1,Word of Mouth,3.7
+PCL10552,Corporate,Female,UAE,Middle East,1972-03-20,Investment,0,Website,4.6
+PCL10553,Individual,Female,Australia,Asia Pacific,2000-04-09,Personal Use,1,Agent Referral,4.3
+PCL10554,Individual,Female,Canada,North America,1994-04-12,Both,1,Agent Referral,3.8
+PCL10555,Individual,Male,Canada,North America,1996-11-09,Personal Use,0,Event/Expo,3.8
+PCL10556,Individual,Male,UK,Europe,1978-09-11,Investment,0,Word of Mouth,4.0
+PCL10557,Individual,Male,UK,Europe,1998-05-27,Personal Use,1,Website,3.3
+PCL10558,Corporate,Male,Singapore,Asia Pacific,1965-10-13,Investment,0,Website,3.7
+PCL10559,Individual,Female,Australia,Asia Pacific,1992-12-03,Investment,0,Email Campaign,3.8
+PCL10560,Individual,Female,Australia,Asia Pacific,2000-02-04,Personal Use,1,Website,3.3
+PCL10561,Corporate,Male,China,Asia Pacific,1962-11-21,Both,0,Word of Mouth,4.3
+PCL10562,Individual,Female,USA,North America,1957-04-09,Investment,0,Word of Mouth,5.0
+PCL10563,Individual,Female,USA,North America,1990-09-15,Personal Use,0,Social Media,4.1
+PCL10564,Corporate,Male,UK,Europe,1970-03-09,Investment,0,Event/Expo,3.7
+PCL10565,Individual,Female,India,South Asia,2001-12-28,Investment,1,Email Campaign,4.3
+PCL10566,Individual,Male,France,Europe,1962-05-27,Investment,0,Website,4.5
+PCL10567,Corporate,Female,Singapore,Asia Pacific,1968-03-06,Investment,1,Event/Expo,2.9
+PCL10568,Individual,Male,Singapore,Asia Pacific,1964-08-20,Personal Use,1,Social Media,3.7
+PCL10569,Individual,Female,USA,North America,1990-05-12,Investment,1,Social Media,2.5
+PCL10570,Corporate,Female,Singapore,Asia Pacific,1977-08-25,Investment,0,Agent Referral,4.0
+PCL10571,Individual,Female,China,Asia Pacific,1970-06-28,Investment,0,Website,4.2
+PCL10572,Individual,Male,Australia,Asia Pacific,1995-02-20,Personal Use,1,Website,4.6
+PCL10573,Individual,Female,Canada,North America,1992-01-01,Personal Use,1,Website,3.8
+PCL10574,Corporate,Female,UK,Europe,1966-06-24,Investment,0,Word of Mouth,3.8
+PCL10575,Corporate,Male,USA,North America,1987-07-03,Investment,1,,4.3
+PCL10576,Individual,Male,Australia,Asia Pacific,2001-03-03,Personal Use,0,Social Media,2.3
+PCL10577,Corporate,Male,Singapore,Asia Pacific,1986-02-28,Investment,0,Website,4.0
+PCL10578,Corporate,Male,Singapore,Asia Pacific,1985-04-15,Investment,1,Event/Expo,4.3
+PCL10579,Individual,Male,China,Asia Pacific,1959-08-24,Investment,0,Website,3.5
+PCL10580,Individual,Male,Singapore,Asia Pacific,1980-01-16,Investment,0,Website,4.8
+PCL10581,Individual,,India,South Asia,1994-03-18,Both,1,Website,3.8
+PCL10582,Individual,Male,UK,Europe,2001-11-29,Personal Use,1,Website,3.4
+PCL10583,Individual,Male,USA,North America,1966-01-01,Investment,0,Agent Referral,4.5
+PCL10584,Corporate,Male,Singapore,Asia Pacific,1973-02-12,Personal Use,0,Email Campaign,5.0
+PCL10585,Corporate,Male,Singapore,Asia Pacific,1982-06-16,Investment,1,Event/Expo,4.0
+PCL10586,Corporate,Male,Singapore,Asia Pacific,1988-08-03,Investment,0,Email Campaign,4.3
+PCL10587,Corporate,Female,Germany,Europe,1990-08-12,Investment,0,Website,3.7
+PCL10588,Individual,Male,USA,North America,1997-10-02,Personal Use,1,Event/Expo,3.1
+PCL10589,Individual,Male,USA,North America,1996-06-01,Personal Use,1,Social Media,4.1
+PCL10590,Individual,Male,UK,Europe,1956-06-30,Investment,1,Word of Mouth,
+PCL10591,Corporate,Female,China,Asia Pacific,1963-04-04,Personal Use,0,Agent Referral,4.2
+PCL10592,Individual,Female,France,Europe,1978-04-11,Both,0,Agent Referral,4.5
+PCL10593,Individual,,USA,North America,1981-03-09,Investment,0,Agent Referral,4.4
+PCL10594,Individual,Male,India,South Asia,1997-04-16,Personal Use,1,Website,3.8
+PCL10595,Individual,Female,India,South Asia,1996-09-12,Personal Use,1,Social Media,4.2
+PCL10596,Individual,Female,China,Asia Pacific,1972-08-25,Investment,0,Agent Referral,3.9
+PCL10597,Individual,Female,UK,Europe,1971-12-03,Personal Use,1,Word of Mouth,4.5
+PCL10598,Individual,,Singapore,Asia Pacific,1983-08-05,Investment,0,Email Campaign,4.3
+PCL10599,Individual,Male,USA,North America,1967-03-14,Both,0,Website,4.0
+PCL10600,Individual,Male,Australia,Asia Pacific,1997-03-08,Personal Use,0,Social Media,3.8
+PCL10601,Corporate,Male,France,Europe,1959-01-09,Investment,0,Agent Referral,4.8
+PCL10602,Individual,Male,UK,Europe,1958-02-25,Investment,0,Word of Mouth,4.3
+PCL10603,Individual,Female,Australia,Asia Pacific,1991-01-31,Personal Use,1,Agent Referral,4.1
+PCL10604,Corporate,Male,Singapore,Asia Pacific,1987-07-11,Both,0,Agent Referral,4.6
+PCL10605,Individual,Male,UK,Europe,1968-08-13,Personal Use,0,Event/Expo,4.7
+PCL10606,Corporate,Female,UK,Europe,1972-09-25,Investment,0,Agent Referral,5.0
+PCL10607,Corporate,Male,UAE,Middle East,1983-07-01,Both,0,Agent Referral,3.5
+PCL10608,Corporate,Female,USA,North America,1972-10-18,Investment,0,Social Media,3.3
+PCL10609,Individual,Male,India,South Asia,1998-07-14,Personal Use,1,Email Campaign,2.5
+PCL10610,Individual,Male,USA,North America,1981-05-16,Investment,0,Website,4.9
+PCL10611,Corporate,Male,UK,Europe,1976-10-21,Investment,0,Email Campaign,4.5
+PCL10612,Individual,Female,USA,North America,1989-05-14,Both,1,Social Media,
+PCL10613,Individual,Female,Australia,Asia Pacific,1992-02-09,Personal Use,1,Website,3.8
+PCL10614,Individual,Female,Canada,North America,1998-12-17,Personal Use,1,Social Media,2.9
+PCL10615,Individual,Female,Canada,North America,1995-04-19,Personal Use,1,Website,5.0
+PCL10616,Corporate,Male,USA,North America,1963-11-18,Investment,1,Website,4.3
+PCL10617,Individual,Male,USA,North America,1996-02-13,Personal Use,1,Agent Referral,3.7
+PCL10618,Individual,Male,Singapore,Asia Pacific,1959-12-09,Personal Use,0,Website,4.6
+PCL10619,Corporate,Male,Germany,Europe,1965-06-15,Investment,1,Agent Referral,4.1
+PCL10620,Individual,Male,Canada,North America,2000-11-26,Personal Use,1,,3.7
+PCL10621,Individual,Female,UAE,Middle East,1973-08-02,Investment,0,Word of Mouth,4.4
+PCL10622,Individual,Non-Binary,UAE,Middle East,1968-03-23,Investment,0,,4.4
+PCL10623,Corporate,Male,USA,North America,1976-06-02,Investment,1,Email Campaign,4.8
+PCL10624,Individual,Male,USA,North America,1977-11-10,Both,0,Agent Referral,4.9
+PCL10625,Individual,Female,Canada,North America,1999-11-29,Personal Use,1,Social Media,4.6
+PCL10626,Individual,Male,USA,North America,2001-01-26,Personal Use,1,Social Media,3.3
+PCL10627,Corporate,Male,UAE,Middle East,1991-09-08,Investment,0,Website,3.4
+PCL10628,Corporate,Female,USA,North America,1957-10-20,Investment,0,Social Media,4.6
+PCL10629,Individual,Male,Singapore,Asia Pacific,1972-05-14,Investment,1,Agent Referral,4.2
+PCL10630,Corporate,Female,UK,Europe,1965-12-24,Investment,0,Website,
+PCL10631,Corporate,Male,UK,Europe,1963-12-24,Investment,1,Social Media,3.4
+PCL10632,Corporate,Male,Germany,Europe,1977-12-15,Personal Use,0,Agent Referral,4.7
+PCL10633,Corporate,Male,Germany,Europe,1972-01-15,Both,0,Agent Referral,3.8
+PCL10634,Individual,Male,Singapore,Asia Pacific,1964-02-25,Investment,0,Event/Expo,4.0
+PCL10635,Individual,Male,China,Asia Pacific,1960-05-28,Investment,0,Agent Referral,3.7
+PCL10636,Individual,Female,USA,North America,1994-10-28,Personal Use,1,Agent Referral,2.6
+PCL10637,Corporate,Female,UAE,Middle East,1987-02-09,Personal Use,0,Website,4.3
+PCL10638,Corporate,Male,Germany,Europe,1992-01-22,Investment,0,Social Media,3.9
+PCL10639,Individual,Male,USA,North America,1955-03-30,Investment,0,Agent Referral,4.2
+PCL10640,Individual,Male,France,Europe,1980-11-06,Personal Use,0,Agent Referral,4.2
+PCL10641,Corporate,Male,Singapore,Asia Pacific,1972-11-01,Both,1,Agent Referral,4.0
+PCL10642,Individual,Female,Canada,North America,1990-02-25,Personal Use,1,Social Media,4.6
+PCL10643,Corporate,Male,UAE,Middle East,1978-08-31,Investment,0,Website,4.1
+PCL10644,Individual,Female,USA,North America,1989-06-29,Personal Use,1,Website,2.7
+PCL10645,Corporate,Male,Singapore,Asia Pacific,1964-03-07,Investment,1,Website,
+PCL10646,Individual,Male,India,South Asia,1998-06-21,Personal Use,0,Agent Referral,3.4
+PCL10647,Individual,Non-Binary,Australia,Asia Pacific,1994-09-26,Personal Use,1,Social Media,2.0
+PCL10648,Corporate,Male,France,Europe,1974-06-08,Investment,0,Word of Mouth,4.6
+PCL10649,Individual,Male,Australia,Asia Pacific,1993-02-10,Both,1,Email Campaign,3.5
+PCL10650,Corporate,Male,UAE,Middle East,1975-07-22,Investment,0,Email Campaign,4.5
+PCL10651,Corporate,Male,USA,North America,1959-03-12,Investment,0,Word of Mouth,5.0
+PCL10652,Individual,Male,Australia,Asia Pacific,1998-11-30,Both,0,Social Media,4.3
+PCL10653,Individual,Male,China,Asia Pacific,1979-04-10,Investment,0,Website,4.1
+PCL10654,Corporate,Male,Germany,Europe,1968-03-05,Investment,0,,3.3
+PCL10655,Individual,Male,UAE,Middle East,1981-07-09,Investment,0,Website,5.0
+PCL10656,Individual,Female,UK,Europe,1973-11-10,Both,0,Event/Expo,4.6
+PCL10657,Corporate,Male,UAE,Middle East,1970-07-02,Both,1,Website,3.9
+PCL10658,Individual,Female,China,Asia Pacific,1971-05-28,Investment,0,Agent Referral,4.2
+PCL10659,Individual,Male,Singapore,Asia Pacific,1968-12-13,Investment,0,Word of Mouth,4.7
+PCL10660,Corporate,Male,China,Asia Pacific,1983-03-06,Investment,0,Agent Referral,4.1
+PCL10661,Corporate,Male,Singapore,Asia Pacific,1966-05-23,Investment,0,,3.6
+PCL10662,Individual,Female,Singapore,Asia Pacific,1980-01-05,Investment,0,Agent Referral,4.4
+PCL10663,Individual,Male,USA,North America,1975-05-09,Investment,0,Website,4.2
+PCL10664,Corporate,Male,UK,Europe,1978-07-21,Both,0,,3.9
+PCL10665,Individual,Male,UK,Europe,1961-03-03,Investment,0,Word of Mouth,3.8
+PCL10666,Individual,Male,UK,Europe,1974-08-27,Personal Use,0,Website,4.6
+PCL10667,Corporate,Male,UK,Europe,1987-09-07,Investment,0,Agent Referral,3.8
+PCL10668,Corporate,Male,USA,North America,1991-04-30,Investment,1,Website,4.7
+PCL10669,Individual,,Australia,Asia Pacific,1995-12-07,Personal Use,1,Email Campaign,
+PCL10670,Corporate,Male,Germany,Europe,1983-08-27,Both,0,Event/Expo,4.4
+PCL10671,Corporate,,Singapore,Asia Pacific,1975-09-01,Investment,0,Event/Expo,5.0
+PCL10672,Individual,Male,USA,North America,1967-01-18,Investment,0,Event/Expo,3.2
+PCL10673,Individual,Male,USA,North America,1990-10-10,Investment,1,Agent Referral,3.4
+PCL10674,Corporate,Male,UAE,Middle East,1964-02-18,Both,1,Word of Mouth,4.0
+PCL10675,Individual,Male,USA,North America,1953-08-13,Both,0,Social Media,4.2
+PCL10676,Corporate,,UK,Europe,1966-11-13,Investment,0,Agent Referral,3.5
+PCL10677,Individual,Female,Australia,Asia Pacific,1997-06-24,Investment,1,Website,2.9
+PCL10678,Individual,Female,UK,Europe,1977-07-08,Both,1,Agent Referral,5.0
+PCL10679,Corporate,Female,UAE,Middle East,1988-09-17,Both,0,Website,4.4
+PCL10680,Corporate,Male,Singapore,Asia Pacific,1969-02-25,Personal Use,1,Agent Referral,4.8
+PCL10681,Corporate,Male,Germany,Europe,1966-07-28,Investment,0,Agent Referral,4.3
+PCL10682,Corporate,Male,UAE,Middle East,1977-11-27,Investment,0,Agent Referral,3.3
+PCL10683,Individual,Male,USA,North America,1971-08-24,Personal Use,0,Website,3.9
+PCL10684,Individual,Non-Binary,USA,North America,1995-12-19,Personal Use,1,Agent Referral,3.9
+PCL10685,Individual,Female,USA,North America,1964-04-28,Both,0,Social Media,4.2
+PCL10686,Individual,Female,France,Europe,1956-10-04,Both,1,Agent Referral,4.8
+PCL10687,Corporate,Male,Singapore,Asia Pacific,1969-12-21,Investment,0,Event/Expo,3.8
+PCL10688,Individual,Male,India,South Asia,1996-07-04,Personal Use,1,Word of Mouth,3.4
+PCL10689,Individual,Female,Canada,North America,2000-11-29,Both,0,Agent Referral,
+PCL10690,Individual,Male,USA,North America,1961-07-10,Investment,1,Agent Referral,4.4
+PCL10691,Corporate,Male,Singapore,Asia Pacific,1975-12-19,Investment,0,Social Media,4.5
+PCL10692,Corporate,Male,UAE,Middle East,1967-07-18,Investment,0,Agent Referral,4.5
+PCL10693,Corporate,Female,USA,North America,1976-09-03,Investment,0,Word of Mouth,4.3
+PCL10694,Corporate,Male,USA,North America,1976-10-17,Investment,1,,4.2
+PCL10695,Corporate,Male,UAE,Middle East,1986-05-11,Investment,0,Website,4.2
+PCL10696,Corporate,Female,Singapore,Asia Pacific,1981-09-23,Both,0,Agent Referral,4.5
+PCL10697,Individual,,UK,Europe,1999-01-25,Personal Use,1,Social Media,3.8
+PCL10698,Individual,Male,UAE,Middle East,1983-10-09,Investment,0,Event/Expo,4.2
+PCL10699,Corporate,Male,Singapore,Asia Pacific,1990-06-18,Investment,0,Agent Referral,4.4
+PCL10700,Corporate,Male,USA,North America,1984-09-16,Investment,0,,3.8
+PCL10701,Individual,Male,Singapore,Asia Pacific,1961-12-18,Investment,0,Social Media,3.9
+PCL10702,Individual,Female,India,South Asia,1989-03-07,Investment,1,Social Media,4.2
+PCL10703,Corporate,Male,UK,Europe,1980-08-06,Both,1,Agent Referral,
+PCL10704,Individual,Male,Canada,North America,1991-06-17,Personal Use,1,Word of Mouth,
+PCL10705,Individual,Male,UK,Europe,1963-05-25,Investment,0,Agent Referral,3.4
+PCL10706,Corporate,Female,UAE,Middle East,1981-02-20,Both,0,Website,4.2
+PCL10707,Individual,Female,UK,Europe,1989-05-25,Personal Use,1,Website,2.8
+PCL10708,Individual,Female,Canada,North America,1997-09-04,Personal Use,0,Website,4.7
+PCL10709,Individual,,UAE,Middle East,1970-06-05,Personal Use,1,Agent Referral,3.2
+PCL10710,Individual,Female,UK,Europe,1995-09-13,Personal Use,1,Social Media,4.6
+PCL10711,Individual,Female,UAE,Middle East,1973-09-18,Investment,0,Social Media,
+PCL10712,Individual,Male,Australia,Asia Pacific,1994-06-09,Personal Use,0,Social Media,3.5
+PCL10713,Corporate,Male,France,Europe,1959-12-11,Both,0,Website,4.4
+PCL10714,Corporate,Male,France,Europe,1953-08-10,Investment,0,Word of Mouth,4.7
+PCL10715,Individual,Female,Australia,Asia Pacific,1994-02-01,Investment,1,Social Media,3.6
+PCL10716,Individual,Female,Singapore,Asia Pacific,1963-06-01,Investment,1,,4.8
+PCL10717,Corporate,Female,UK,Europe,1979-12-01,Investment,1,Word of Mouth,4.0
+PCL10718,Corporate,Male,Germany,Europe,1980-06-12,Investment,0,Agent Referral,4.0
+PCL10719,Individual,Male,UK,Europe,1966-04-30,Investment,0,Agent Referral,4.0
+PCL10720,Corporate,Female,USA,North America,1975-02-08,Investment,0,,4.2
+PCL10721,Corporate,Male,UK,Europe,1988-01-26,Investment,0,Email Campaign,4.1
+PCL10722,Individual,Female,UAE,Middle East,1962-05-15,Investment,0,Social Media,3.3
+PCL10723,Individual,Male,UK,Europe,1958-02-14,Investment,0,Word of Mouth,4.2
+PCL10724,Corporate,Male,UK,Europe,1974-03-27,Investment,0,Agent Referral,4.3
+PCL10725,Corporate,Male,Germany,Europe,1970-12-18,Investment,0,Social Media,4.0
+PCL10726,Individual,Male,China,Asia Pacific,1978-01-16,Investment,0,Word of Mouth,4.1
+PCL10727,Corporate,Male,UK,Europe,1986-10-06,Investment,0,Social Media,4.2
+PCL10728,Individual,Male,UAE,Middle East,1969-01-10,Investment,1,Event/Expo,4.4
+PCL10729,Corporate,Female,Germany,Europe,1990-07-02,Investment,0,Word of Mouth,3.6
+PCL10730,Individual,Male,France,Europe,1970-02-08,Investment,0,Word of Mouth,4.4
+PCL10731,Corporate,Female,Singapore,Asia Pacific,1982-06-13,Investment,1,Agent Referral,4.0
+PCL10732,Individual,Male,France,Europe,1962-02-28,Both,0,Event/Expo,4.3
+PCL10733,Individual,Male,USA,North America,1963-04-01,Investment,1,Agent Referral,4.4
+PCL10734,Individual,Male,UAE,Middle East,1975-06-23,Investment,0,Website,3.3
+PCL10735,Individual,Male,Canada,North America,1991-03-14,Personal Use,1,Social Media,4.2
+PCL10736,Individual,Non-Binary,UK,Europe,1989-04-18,Personal Use,1,Agent Referral,3.9
+PCL10737,Corporate,Female,UAE,Middle East,1968-04-07,Investment,0,Website,4.0
+PCL10738,Individual,Male,UAE,Middle East,1965-10-29,Investment,0,Word of Mouth,4.9
+PCL10739,Corporate,Male,UAE,Middle East,1986-04-08,Investment,1,Agent Referral,5.0
+PCL10740,Corporate,Male,Singapore,Asia Pacific,1982-05-02,Both,0,Social Media,
+PCL10741,Individual,Female,UK,Europe,1994-12-01,Personal Use,1,Social Media,2.5
+PCL10742,Individual,Female,UK,Europe,2000-01-06,Both,1,Website,2.8
+PCL10743,Individual,Male,Australia,Asia Pacific,1993-09-26,Both,1,Social Media,3.2
+PCL10744,Individual,Male,UAE,Middle East,1982-08-19,Personal Use,1,Agent Referral,4.6
+PCL10745,Individual,Male,China,Asia Pacific,1959-04-23,Investment,0,Agent Referral,4.5
+PCL10746,Individual,Male,Singapore,Asia Pacific,1983-05-25,Investment,1,Word of Mouth,3.8
+PCL10747,Corporate,,UAE,Middle East,1982-12-08,Investment,1,Website,4.3
+PCL10748,Corporate,Male,USA,North America,1968-08-23,Both,0,Event/Expo,3.8
+PCL10749,Individual,Male,Australia,Asia Pacific,2001-11-07,Personal Use,1,Social Media,3.2
+PCL10750,Individual,,USA,North America,2001-04-07,Personal Use,1,Email Campaign,2.8
+PCL10751,Individual,Male,Singapore,Asia Pacific,1960-06-01,Investment,0,Email Campaign,4.3
+PCL10752,Individual,Male,UK,Europe,1954-04-04,Investment,1,Social Media,4.2
+PCL10753,Individual,Female,UAE,Middle East,1960-01-12,Investment,0,Word of Mouth,4.3
+PCL10754,Corporate,Male,Singapore,Asia Pacific,1978-03-11,Investment,1,Website,4.4
+PCL10755,Individual,Female,UK,Europe,1958-09-29,Investment,1,Word of Mouth,4.3
+PCL10756,Individual,Female,USA,North America,1987-10-20,Investment,0,Agent Referral,5.0
+PCL10757,Individual,,India,South Asia,1995-09-19,Investment,0,Word of Mouth,3.9
+PCL10758,Individual,Male,UK,Europe,1968-12-28,Investment,0,Website,4.3
+PCL10759,Individual,Female,USA,North America,2001-04-10,Personal Use,1,Website,3.1
+PCL10760,Individual,Female,India,South Asia,1992-10-03,Both,1,Word of Mouth,4.0
+PCL10761,Corporate,Male,UK,Europe,1978-07-18,Investment,1,,3.6
+PCL10762,Corporate,Male,UK,Europe,1965-02-20,Investment,0,Agent Referral,4.3
+PCL10763,Individual,Female,USA,North America,1968-11-22,Investment,1,Social Media,5.0
+PCL10764,Individual,Female,UK,Europe,1994-01-30,Both,1,Social Media,3.5
+PCL10765,Individual,Female,France,Europe,1972-07-29,Personal Use,0,Agent Referral,4.9
+PCL10766,Corporate,Male,Singapore,Asia Pacific,1985-04-12,Investment,1,Agent Referral,3.5
+PCL10767,Individual,Male,USA,North America,1992-10-17,Personal Use,0,Social Media,3.6
+PCL10768,Corporate,,UAE,Middle East,1961-03-29,Investment,1,Agent Referral,5.0
+PCL10769,Corporate,Female,China,Asia Pacific,1983-08-24,Personal Use,1,Website,3.9
+PCL10770,Individual,Non-Binary,China,Asia Pacific,1984-01-20,Investment,1,Website,5.0
+PCL10771,Corporate,Male,Germany,Europe,1981-08-16,Investment,1,Social Media,4.3
+PCL10772,Corporate,Male,Germany,Europe,1976-08-04,Investment,1,Agent Referral,3.6
+PCL10773,Individual,,India,South Asia,1997-07-08,Personal Use,1,Social Media,4.0
+PCL10774,Corporate,Male,UK,Europe,1966-06-25,Investment,0,Website,4.4
+PCL10775,Corporate,Male,Singapore,Asia Pacific,1982-10-13,Investment,0,Social Media,4.2
+PCL10776,Corporate,Female,USA,North America,1964-03-18,Both,0,Website,3.1
+PCL10777,Individual,Female,USA,North America,1991-01-05,Personal Use,1,Website,3.2
+PCL10778,Individual,Female,Canada,North America,2001-12-10,Personal Use,1,Word of Mouth,3.5
+PCL10779,Individual,,Canada,North America,1995-03-24,Investment,1,Email Campaign,3.6
+PCL10780,Individual,Female,India,South Asia,1995-07-07,Personal Use,1,Social Media,4.0
+PCL10781,Corporate,Male,UK,Europe,1976-07-10,Investment,1,,4.0
+PCL10782,Individual,Male,UK,Europe,1982-11-22,Both,0,Agent Referral,4.2
+PCL10783,Corporate,Male,UAE,Middle East,1971-08-11,Investment,0,Word of Mouth,4.1
+PCL10784,Individual,,Canada,North America,2001-01-21,Both,0,Social Media,4.0
+PCL10785,Individual,Female,USA,North America,1989-12-25,Personal Use,1,Website,3.9
+PCL10786,Individual,Male,China,Asia Pacific,1961-04-15,Investment,1,Agent Referral,4.7
+PCL10787,Individual,Male,Singapore,Asia Pacific,1961-08-10,Investment,1,Word of Mouth,4.6
+PCL10788,Individual,Male,China,Asia Pacific,1986-03-13,Personal Use,0,Website,4.4
+PCL10789,Individual,Male,France,Europe,1953-05-05,Both,0,Agent Referral,4.6
+PCL10790,Individual,Male,USA,North America,1998-02-16,Personal Use,1,Social Media,2.6
+PCL10791,Individual,Male,India,South Asia,1998-04-26,Personal Use,1,Social Media,3.9
+PCL10792,Individual,Female,Australia,Asia Pacific,1998-06-24,Investment,0,Word of Mouth,3.7
+PCL10793,Individual,Male,USA,North America,1976-04-19,Investment,1,Word of Mouth,4.3
+PCL10794,Individual,Female,Canada,North America,1992-10-10,Personal Use,1,Website,2.8
+PCL10795,Corporate,Non-Binary,Singapore,Asia Pacific,1960-11-22,Investment,0,Agent Referral,3.7
+PCL10796,Individual,Male,UK,Europe,1979-09-27,Investment,0,Agent Referral,4.9
+PCL10797,Corporate,Male,UAE,Middle East,1991-08-23,Investment,0,Website,3.9
+PCL10798,Corporate,Female,Singapore,Asia Pacific,1987-02-03,Both,0,Agent Referral,4.5
+PCL10799,Individual,Female,UK,Europe,1987-01-31,Investment,0,,4.2
+PCL10800,Corporate,Male,UAE,Middle East,1978-06-21,Investment,1,Agent Referral,4.2
+PCL10801,Corporate,Female,UAE,Middle East,1983-09-14,Investment,0,Website,4.4
+PCL10802,Corporate,Male,Germany,Europe,1984-02-15,Investment,0,Agent Referral,3.6
+PCL10803,Individual,Male,China,Asia Pacific,1971-08-26,Both,0,Event/Expo,
+PCL10804,Individual,Male,Canada,North America,1999-03-01,Personal Use,1,Email Campaign,3.3
+PCL10805,Individual,Male,China,Asia Pacific,1973-08-12,Investment,1,Agent Referral,4.0
+PCL10806,Corporate,Male,UK,Europe,1964-03-25,Personal Use,0,Website,4.0
+PCL10807,Individual,Male,UAE,Middle East,1963-04-10,Investment,1,Agent Referral,4.7
+PCL10808,Corporate,Female,USA,North America,1962-06-25,Investment,0,Website,4.0
+PCL10809,Corporate,Female,Singapore,Asia Pacific,1961-05-30,Investment,0,Email Campaign,5.0
+PCL10810,Individual,Male,China,Asia Pacific,1985-04-19,Personal Use,0,Social Media,3.8
+PCL10811,Individual,Male,India,South Asia,1996-08-27,Personal Use,1,Social Media,3.5
+PCL10812,Corporate,Male,USA,North America,1968-06-08,Investment,1,Agent Referral,3.7
+PCL10813,Corporate,Female,USA,North America,1985-09-22,Both,0,Agent Referral,4.6
+PCL10814,Corporate,Male,Germany,Europe,1976-10-04,Investment,1,Social Media,4.0
+PCL10815,Individual,Male,UK,Europe,1958-03-24,Investment,0,Word of Mouth,4.9
+PCL10816,Corporate,Male,USA,North America,1977-09-11,Investment,0,Event/Expo,3.2
+PCL10817,Individual,Male,UAE,Middle East,1952-05-30,Investment,0,Agent Referral,4.7
+PCL10818,Individual,Female,Singapore,Asia Pacific,1963-01-02,Investment,0,Website,4.6
+PCL10819,Corporate,Male,USA,North America,1965-01-21,Both,0,Event/Expo,4.6
+PCL10820,Individual,Male,UAE,Middle East,1965-03-02,Investment,0,Word of Mouth,4.7
+PCL10821,Corporate,Male,UAE,Middle East,1991-01-29,Both,0,Agent Referral,3.6
+PCL10822,Individual,Male,USA,North America,1981-08-20,Investment,0,Email Campaign,4.9
+PCL10823,Individual,Male,Singapore,Asia Pacific,1964-09-27,Both,0,Website,5.0
+PCL10824,Individual,Male,France,Europe,1973-08-10,Investment,0,Agent Referral,4.5
+PCL10825,Individual,Male,Singapore,Asia Pacific,1957-05-31,Investment,0,Word of Mouth,4.5
+PCL10826,Corporate,,UAE,Middle East,1980-04-10,Personal Use,0,Agent Referral,4.6
+PCL10827,Individual,Male,UK,Europe,1976-04-08,Investment,0,Word of Mouth,5.0
+PCL10828,Individual,Male,USA,North America,1998-01-31,Personal Use,0,Website,3.3
+PCL10829,Individual,Male,USA,North America,1967-06-13,Investment,1,Website,4.5
+PCL10830,Corporate,Male,China,Asia Pacific,1981-09-25,Investment,1,Social Media,4.1
+PCL10831,Individual,Male,India,South Asia,1991-09-29,Both,1,Website,2.8
+PCL10832,Individual,Female,USA,North America,1962-10-09,Personal Use,1,Agent Referral,4.3
+PCL10833,Individual,Male,Singapore,Asia Pacific,1978-12-28,Both,0,Event/Expo,4.3
+PCL10834,Corporate,Male,USA,North America,1984-02-20,Investment,0,Agent Referral,3.5
+PCL10835,Individual,Female,India,South Asia,1995-10-14,Personal Use,1,Social Media,3.6
+PCL10836,Individual,Male,UAE,Middle East,1980-04-21,Investment,0,Social Media,4.3
+PCL10837,Individual,Male,Australia,Asia Pacific,1998-09-13,Personal Use,1,Email Campaign,4.5
+PCL10838,Corporate,Male,Singapore,Asia Pacific,1974-01-13,Investment,0,Agent Referral,3.4
+PCL10839,Individual,Male,UAE,Middle East,1976-09-06,Both,0,Agent Referral,
+PCL10840,Individual,Male,France,Europe,1970-06-05,Investment,0,Website,4.5
+PCL10841,Individual,,Australia,Asia Pacific,2000-01-13,Both,0,Email Campaign,3.6
+PCL10842,Individual,Male,UK,Europe,1980-09-06,Investment,1,Word of Mouth,4.5
+PCL10843,Individual,Male,UK,Europe,1958-12-10,Investment,0,Word of Mouth,4.3
+PCL10844,Corporate,Non-Binary,UK,Europe,1965-06-20,Investment,0,Agent Referral,4.1
+PCL10845,Individual,,UK,Europe,1999-05-05,Personal Use,1,Website,3.7
+PCL10846,Corporate,Male,Singapore,Asia Pacific,1968-08-26,Both,0,Website,4.1
+PCL10847,Individual,Male,UK,Europe,1990-07-10,Personal Use,1,Website,3.8
+PCL10848,Corporate,Male,USA,North America,1987-12-12,Personal Use,0,Social Media,5.0
+PCL10849,Individual,Male,India,South Asia,1995-07-08,Personal Use,1,Email Campaign,
+PCL10850,Individual,Male,India,South Asia,1998-04-08,Personal Use,1,Social Media,3.3
+PCL10851,Individual,Female,UK,Europe,1993-11-20,Personal Use,1,Social Media,3.2
+PCL10852,Individual,Female,China,Asia Pacific,1970-07-18,Investment,0,Agent Referral,3.9
+PCL10853,Individual,Male,USA,North America,1989-06-27,Investment,0,Social Media,3.2
+PCL10854,Corporate,Female,UAE,Middle East,1975-04-21,Personal Use,1,Website,4.5
+PCL10855,Individual,Male,India,South Asia,1993-11-19,Investment,0,Social Media,4.5
+PCL10856,Corporate,Female,USA,North America,1987-09-26,Investment,1,Agent Referral,3.9
+PCL10857,Corporate,Male,USA,North America,1988-05-26,Investment,1,Agent Referral,3.5
+PCL10858,Individual,Male,UAE,Middle East,1969-09-06,Personal Use,0,Social Media,4.4
+PCL10859,Individual,Female,UAE,Middle East,1987-01-31,Investment,0,Agent Referral,3.9
+PCL10860,Corporate,Female,UAE,Middle East,1980-09-26,Personal Use,1,Agent Referral,4.5
+PCL10861,Corporate,Female,USA,North America,1978-06-03,Investment,1,Event/Expo,4.0
+PCL10862,Individual,Male,Australia,Asia Pacific,1989-01-18,Personal Use,1,Website,2.7
+PCL10863,Corporate,Female,UAE,Middle East,1969-12-05,Investment,0,Agent Referral,4.7
+PCL10864,Corporate,Female,UAE,Middle East,1980-09-20,Both,1,Agent Referral,5.0
+PCL10865,Individual,Male,India,South Asia,1996-11-29,Personal Use,1,Agent Referral,3.2
+PCL10866,Individual,Female,UK,Europe,1995-07-21,Investment,0,Social Media,3.4
+PCL10867,Individual,Male,India,South Asia,1995-01-08,Investment,1,Agent Referral,3.8
+PCL10868,Corporate,Male,Singapore,Asia Pacific,1990-11-25,Investment,0,Email Campaign,4.1
+PCL10869,Corporate,Male,France,Europe,1966-04-01,Investment,0,Word of Mouth,4.8
+PCL10870,Individual,Non-Binary,India,South Asia,1998-03-26,Investment,1,Website,4.8
+PCL10871,Individual,Female,Singapore,Asia Pacific,1966-08-21,Investment,1,Social Media,4.1
+PCL10872,Individual,Male,China,Asia Pacific,1959-02-14,Personal Use,1,Event/Expo,3.8
+PCL10873,Corporate,Male,Singapore,Asia Pacific,1988-07-17,Both,0,Agent Referral,3.2
+PCL10874,Individual,Female,USA,North America,1966-09-06,Both,0,Word of Mouth,3.8
+PCL10875,Corporate,Male,UK,Europe,1989-09-13,Investment,1,Agent Referral,3.9
+PCL10876,Corporate,Male,UAE,Middle East,1972-01-12,Investment,1,Agent Referral,4.8
+PCL10877,Individual,Non-Binary,Australia,Asia Pacific,2001-04-23,Personal Use,1,Website,3.3
+PCL10878,Individual,Male,UAE,Middle East,1959-01-22,Investment,0,Website,4.7
+PCL10879,Corporate,Male,Germany,Europe,1976-07-27,Both,0,Agent Referral,3.9
+PCL10880,Individual,Female,India,South Asia,1991-06-25,Personal Use,1,Website,4.3
+PCL10881,Individual,Non-Binary,USA,North America,1994-02-08,Personal Use,1,Website,5.0
+PCL10882,Corporate,,Germany,Europe,1978-05-17,Investment,0,,3.6
+PCL10883,Individual,,Singapore,Asia Pacific,1967-12-31,Both,0,Social Media,4.5
+PCL10884,Individual,Female,India,South Asia,2000-07-19,Personal Use,1,Website,4.2
+PCL10885,Individual,Female,UAE,Middle East,1958-07-20,Investment,0,Website,4.8
+PCL10886,Individual,Non-Binary,Canada,North America,1993-07-18,Personal Use,1,Website,4.7
+PCL10887,Individual,Female,UK,Europe,1994-06-25,Personal Use,1,Social Media,4.0
+PCL10888,Individual,Male,UK,Europe,2000-04-29,Personal Use,1,Email Campaign,3.4
+PCL10889,Individual,Female,Singapore,Asia Pacific,1956-01-06,Investment,0,Website,4.8
+PCL10890,Corporate,Male,USA,North America,1968-08-12,Investment,0,Website,4.5
+PCL10891,Individual,Male,France,Europe,1970-07-30,Investment,0,,4.8
+PCL10892,Individual,Female,Australia,Asia Pacific,1989-09-26,Personal Use,1,Social Media,3.9
+PCL10893,Corporate,Female,UAE,Middle East,1968-01-24,Investment,0,Agent Referral,4.7
+PCL10894,Corporate,,China,Asia Pacific,1986-05-04,Both,1,Event/Expo,4.8
+PCL10895,Individual,Female,UK,Europe,1992-04-02,Personal Use,1,Website,4.4
+PCL10896,Individual,Male,India,South Asia,1998-06-01,Personal Use,1,Social Media,4.0
+PCL10897,Individual,Female,China,Asia Pacific,1975-02-05,Investment,0,Social Media,4.1
+PCL10898,Individual,Male,Australia,Asia Pacific,1995-11-25,Both,1,Email Campaign,3.7
+PCL10899,Corporate,Male,UK,Europe,1967-03-26,Investment,0,Website,4.8
+PCL10900,Corporate,Female,USA,North America,1975-10-07,Both,0,Website,3.5
+PCL10901,Individual,Male,UAE,Middle East,1961-08-03,Both,0,Agent Referral,4.7
+PCL10902,Individual,,Singapore,Asia Pacific,1979-12-25,Personal Use,0,Website,4.5
+PCL10903,Corporate,Female,UAE,Middle East,1978-06-11,Investment,1,Word of Mouth,4.2
+PCL10904,Individual,Male,USA,North America,1957-08-02,Investment,1,Agent Referral,5.0
+PCL10905,Individual,Female,China,Asia Pacific,1976-07-26,Both,0,Agent Referral,4.3
+PCL10906,Individual,Non-Binary,USA,North America,1956-11-08,Personal Use,0,,4.6
+PCL10907,Corporate,Male,UAE,Middle East,1972-09-30,Personal Use,0,Website,3.5
+PCL10908,Individual,Non-Binary,UAE,Middle East,1972-07-26,Investment,0,Social Media,
+PCL10909,Individual,Male,USA,North America,1994-11-26,Personal Use,1,Social Media,4.0
+PCL10910,Corporate,Male,France,Europe,1965-07-04,Investment,0,Word of Mouth,5.0
+PCL10911,Individual,Female,UK,Europe,1961-04-26,Both,0,Word of Mouth,4.5
+PCL10912,Corporate,Male,USA,North America,1986-09-09,Personal Use,1,Agent Referral,4.3
+PCL10913,Corporate,Male,UK,Europe,1965-11-02,Investment,1,Agent Referral,4.0
+PCL10914,Individual,Non-Binary,Australia,Asia Pacific,1999-02-06,Investment,0,Website,4.5
+PCL10915,Corporate,Male,France,Europe,1953-03-11,Investment,0,Word of Mouth,4.6
+PCL10916,Individual,Male,UK,Europe,1993-07-21,Personal Use,0,Agent Referral,3.8
+PCL10917,Individual,Male,Singapore,Asia Pacific,1980-01-15,Both,1,Word of Mouth,4.8
+PCL10918,Individual,Male,USA,North America,1977-05-02,Both,0,Word of Mouth,4.7
+PCL10919,Individual,Female,UK,Europe,1968-09-03,Investment,0,Website,4.0
+PCL10920,Individual,Female,France,Europe,1971-02-11,Personal Use,0,Event/Expo,4.7
+PCL10921,Corporate,Non-Binary,Singapore,Asia Pacific,1981-04-30,Investment,1,Website,4.4
+PCL10922,Corporate,,UK,Europe,1982-04-12,Investment,0,Agent Referral,
+PCL10923,Corporate,,USA,North America,1983-01-19,Investment,0,Agent Referral,
+PCL10924,Individual,Male,France,Europe,1979-10-03,Personal Use,0,Word of Mouth,4.4
+PCL10925,Individual,Non-Binary,India,South Asia,2000-12-30,Personal Use,1,Email Campaign,4.3
+PCL10926,Corporate,Non-Binary,China,Asia Pacific,1963-12-05,Investment,0,Agent Referral,3.4
+PCL10927,Individual,Male,Singapore,Asia Pacific,1974-10-17,Investment,1,Event/Expo,
+PCL10928,Corporate,Male,Singapore,Asia Pacific,1981-06-02,Investment,0,Social Media,4.1
+PCL10929,Corporate,Female,Singapore,Asia Pacific,1982-03-11,Investment,1,Website,4.7
+PCL10930,Individual,Female,Canada,North America,1998-08-16,Personal Use,1,Email Campaign,3.6
+PCL10931,Individual,Male,Canada,North America,1996-03-07,Investment,0,Social Media,3.3
+PCL10932,Individual,Male,USA,North America,1963-11-13,Both,1,Social Media,5.0
+PCL10933,Individual,Male,Canada,North America,1997-06-13,Investment,1,Social Media,2.7
+PCL10934,Corporate,Male,USA,North America,1974-07-03,Personal Use,0,Website,3.9
+PCL10935,Individual,Male,India,South Asia,1990-11-05,Personal Use,1,Agent Referral,3.9
+PCL10936,Corporate,Male,Germany,Europe,1967-07-17,Investment,1,Website,3.6
+PCL10937,Corporate,Male,UAE,Middle East,1963-08-30,Investment,0,Word of Mouth,4.3
+PCL10938,Corporate,Male,Germany,Europe,1973-09-12,Investment,0,Email Campaign,4.3
+PCL10939,Individual,Male,Australia,Asia Pacific,2000-10-09,Investment,1,Word of Mouth,3.7
+PCL10940,Corporate,Male,UAE,Middle East,1976-02-17,Both,0,Agent Referral,3.6
+PCL10941,Individual,Female,Singapore,Asia Pacific,1983-08-14,Personal Use,0,Word of Mouth,3.6
+PCL10942,Individual,Female,Canada,North America,1993-12-18,Personal Use,1,Email Campaign,4.1
+PCL10943,Corporate,Male,Germany,Europe,1968-10-06,Investment,0,Event/Expo,4.2
+PCL10944,Corporate,Male,USA,North America,1974-11-30,Investment,1,Website,3.9
+PCL10945,Individual,Male,China,Asia Pacific,1966-10-22,Investment,0,Website,5.0
+PCL10946,Individual,Female,Australia,Asia Pacific,1995-04-13,Investment,1,Social Media,3.0
+PCL10947,Corporate,Male,Singapore,Asia Pacific,1964-04-23,Investment,0,Agent Referral,3.4
+PCL10948,Individual,Female,UAE,Middle East,1977-08-29,Investment,0,Agent Referral,3.9
+PCL10949,Individual,Female,Australia,Asia Pacific,1997-12-28,Investment,1,Social Media,3.6
+PCL10950,Corporate,Male,Singapore,Asia Pacific,1973-08-12,Investment,0,Website,4.0
+PCL10951,Corporate,Female,Singapore,Asia Pacific,1985-08-17,Investment,0,Email Campaign,3.8
+PCL10952,Corporate,Male,UAE,Middle East,1988-10-06,Investment,1,,4.4
+PCL10953,Individual,Female,India,South Asia,1991-02-06,Personal Use,1,Website,2.8
+PCL10954,Individual,Male,Australia,Asia Pacific,1995-03-25,Personal Use,1,,4.5
+PCL10955,Individual,Female,Singapore,Asia Pacific,1979-08-22,Investment,0,Email Campaign,4.2
+PCL10956,Individual,Female,USA,North America,1997-09-26,Personal Use,1,Website,4.3
+PCL10957,Individual,Female,USA,North America,1969-01-19,Investment,0,Event/Expo,4.4
+PCL10958,Individual,Female,France,Europe,1966-06-16,Investment,0,,4.7
+PCL10959,Individual,Male,UAE,Middle East,1963-01-26,Personal Use,0,Agent Referral,4.5
+PCL10960,Individual,Female,Australia,Asia Pacific,1991-01-28,Both,0,Agent Referral,3.9
+PCL10961,Individual,Female,UAE,Middle East,1970-04-25,Investment,0,Social Media,4.5
+PCL10962,Individual,Male,UAE,Middle East,1971-02-10,Both,0,Word of Mouth,5.0
+PCL10963,Corporate,Female,Singapore,Asia Pacific,1978-10-23,Investment,0,Agent Referral,4.0
+PCL10964,Individual,,France,Europe,1953-11-01,Investment,0,Email Campaign,4.8
+PCL10965,Corporate,Male,Germany,Europe,1981-05-09,Investment,1,Word of Mouth,3.9
+PCL10966,Corporate,Male,USA,North America,1989-06-30,Investment,0,Agent Referral,4.6
+PCL10967,Corporate,,Singapore,Asia Pacific,1982-04-28,Investment,0,Social Media,3.6
+PCL10968,Individual,Female,USA,North America,1994-06-11,Personal Use,1,Website,4.7
+PCL10969,Individual,Non-Binary,Australia,Asia Pacific,1994-01-18,Personal Use,1,Website,3.6
+PCL10970,Corporate,Male,UAE,Middle East,1989-05-08,Investment,0,Website,3.2
+PCL10971,Corporate,Non-Binary,Singapore,Asia Pacific,1966-08-20,Investment,1,Word of Mouth,4.0
+PCL10972,Corporate,Male,USA,North America,1984-10-22,Personal Use,0,Agent Referral,3.6
+PCL10973,Individual,Female,USA,North America,1977-02-09,Personal Use,0,Website,4.9
+PCL10974,Corporate,Non-Binary,Germany,Europe,1993-09-23,Personal Use,0,Agent Referral,3.6
+PCL10975,Individual,Female,USA,North America,1972-11-06,Investment,0,Agent Referral,4.0
+PCL10976,Corporate,,UK,Europe,1974-10-15,Investment,1,,3.0
+PCL10977,Individual,Female,Canada,North America,2001-05-08,Personal Use,1,Website,3.3
+PCL10978,Individual,Male,India,South Asia,1993-01-03,Personal Use,1,Social Media,2.1
+PCL10979,Individual,Male,USA,North America,1958-04-04,Investment,0,Event/Expo,4.1
+PCL10980,Corporate,Female,China,Asia Pacific,1974-12-15,Investment,1,Word of Mouth,4.6
+PCL10981,Corporate,Male,UAE,Middle East,1955-02-23,Both,0,Agent Referral,4.8
+PCL10982,Corporate,Female,China,Asia Pacific,1959-12-04,Investment,0,,4.4
+PCL10983,Individual,Male,USA,North America,1999-03-11,Personal Use,0,Website,3.0
+PCL10984,Individual,Female,Australia,Asia Pacific,1998-06-06,Personal Use,0,Website,3.6
+PCL10985,Individual,Non-Binary,China,Asia Pacific,1984-01-27,Investment,1,Word of Mouth,4.2
+PCL10986,Corporate,Female,Germany,Europe,1988-06-05,Investment,0,Agent Referral,3.3
+PCL10987,Individual,Female,Australia,Asia Pacific,1989-05-01,Personal Use,1,Email Campaign,4.5
+PCL10988,Corporate,Male,UAE,Middle East,1968-04-30,Personal Use,0,Agent Referral,4.3
+PCL10989,Corporate,Male,Singapore,Asia Pacific,1977-10-25,Investment,0,Agent Referral,3.8
+PCL10990,Individual,Male,USA,North America,1999-02-06,Personal Use,1,Social Media,3.6
+PCL10991,Individual,Female,Canada,North America,1993-02-28,Investment,1,Agent Referral,3.7
+PCL10992,Individual,Male,Singapore,Asia Pacific,1965-04-30,Investment,0,Event/Expo,4.0
+PCL10993,Individual,Male,USA,North America,1960-04-17,Investment,0,Email Campaign,4.5
+PCL10994,Individual,Female,Singapore,Asia Pacific,1983-09-13,Investment,0,Website,3.9
+PCL10995,Corporate,Male,Singapore,Asia Pacific,1988-09-27,Investment,0,Agent Referral,3.4
+PCL10996,Individual,Male,UK,Europe,1992-07-22,Personal Use,1,Word of Mouth,3.4
+PCL10997,Corporate,Male,UK,Europe,1973-05-21,Investment,1,Agent Referral,5.0
+PCL10998,Individual,Female,UAE,Middle East,1967-09-16,Investment,0,Event/Expo,4.5
+PCL10999,Individual,Male,Singapore,Asia Pacific,1977-05-07,Investment,0,Word of Mouth,4.4
+PCL11000,Individual,Female,UK,Europe,1968-10-27,Personal Use,0,Agent Referral,4.8
+PCL11001,Individual,Female,Canada,North America,1989-03-10,Personal Use,1,Event/Expo,4.4
+PCL11002,Corporate,Male,Germany,Europe,1966-04-09,Investment,0,Website,4.4
+PCL11003,Individual,Female,India,South Asia,2001-08-07,Both,1,Word of Mouth,3.6
+PCL11004,Individual,,China,Asia Pacific,1963-01-11,Investment,1,Agent Referral,3.9
+PCL11005,Individual,Female,Australia,Asia Pacific,2001-06-30,Personal Use,1,Social Media,4.0
+PCL11006,Individual,Male,USA,North America,1999-06-12,Personal Use,1,Social Media,3.8
+PCL11007,Individual,Male,Singapore,Asia Pacific,1965-10-05,Investment,0,Social Media,
+PCL11008,Corporate,Male,USA,North America,1976-07-13,Investment,0,Social Media,4.2
+PCL11009,Individual,Male,Singapore,Asia Pacific,1979-12-10,Investment,0,Word of Mouth,4.7
+PCL11010,Individual,Male,China,Asia Pacific,1986-04-22,Investment,1,Agent Referral,3.9
+PCL11011,Individual,Male,Australia,Asia Pacific,2001-08-07,Personal Use,1,Agent Referral,4.4
+PCL11012,Corporate,Male,China,Asia Pacific,1970-10-12,Investment,0,Word of Mouth,
+PCL11013,Individual,Non-Binary,Australia,Asia Pacific,1996-07-08,Personal Use,1,Agent Referral,4.8
+PCL11014,Individual,Female,Canada,North America,1995-07-13,Both,1,Social Media,3.2
+PCL11015,Corporate,Male,UK,Europe,1976-12-20,Investment,1,Agent Referral,4.8
+PCL11016,Individual,Male,USA,North America,1970-07-18,Investment,0,Word of Mouth,4.7
+PCL11017,Corporate,Male,UAE,Middle East,1966-05-20,Investment,1,Event/Expo,3.9
+PCL11018,Corporate,Female,UK,Europe,1971-10-13,Both,0,Email Campaign,4.5
+PCL11019,Individual,Female,UK,Europe,1960-01-11,Investment,0,Social Media,
+PCL11020,Individual,Female,Singapore,Asia Pacific,1952-06-25,Both,0,Agent Referral,4.7
+PCL11021,Individual,Male,Canada,North America,2001-04-28,Personal Use,1,Website,3.9
+PCL11022,Individual,Male,France,Europe,1976-01-30,Investment,0,Word of Mouth,4.4
+PCL11023,Individual,Female,UAE,Middle East,1971-06-02,Investment,0,Social Media,4.6
+PCL11024,Corporate,Female,Germany,Europe,1984-02-07,Investment,1,Website,5.0
+PCL11025,Corporate,Male,USA,North America,1988-09-15,Investment,0,Word of Mouth,5.0
+PCL11026,Individual,Male,USA,North America,1963-08-26,Investment,0,Agent Referral,4.4
+PCL11027,Corporate,Male,UAE,Middle East,1982-05-18,Investment,0,Agent Referral,3.9
+PCL11028,Corporate,Male,USA,North America,1952-12-11,Personal Use,0,Word of Mouth,4.6
+PCL11029,Corporate,Female,UAE,Middle East,1965-04-09,Investment,0,Agent Referral,4.2
+PCL11030,Corporate,Male,USA,North America,1988-07-24,Both,0,Word of Mouth,3.4
+PCL11031,Corporate,Female,Singapore,Asia Pacific,1991-12-01,Investment,0,Social Media,3.8
+PCL11032,Individual,Female,USA,North America,1987-11-21,Investment,0,Agent Referral,3.4
+PCL11033,Corporate,Male,USA,North America,1970-02-01,Investment,0,Agent Referral,4.7
+PCL11034,Individual,Female,UAE,Middle East,1977-10-17,Investment,0,Word of Mouth,4.5
+PCL11035,Individual,Female,USA,North America,1985-10-03,Investment,0,Agent Referral,4.0
+PCL11036,Corporate,Male,UAE,Middle East,1991-04-20,Investment,0,Agent Referral,4.7
+PCL11037,Individual,Female,France,Europe,1964-03-16,Both,0,Agent Referral,4.2
+PCL11038,Corporate,Male,China,Asia Pacific,1971-12-01,Investment,0,Website,3.5
+PCL11039,Individual,Female,Australia,Asia Pacific,2001-10-12,Personal Use,1,Website,3.7
+PCL11040,Individual,,Canada,North America,2001-06-08,Personal Use,1,Website,4.2
+PCL11041,Individual,Female,UK,Europe,1997-09-03,Personal Use,0,Social Media,
+PCL11042,Individual,,USA,North America,1973-02-14,Investment,0,Word of Mouth,4.5
+PCL11043,Individual,Female,UAE,Middle East,1975-01-25,Investment,0,Email Campaign,4.7
+PCL11044,Individual,Male,Australia,Asia Pacific,1993-09-29,Personal Use,0,Social Media,3.6
+PCL11045,Individual,Female,Singapore,Asia Pacific,1981-07-31,Personal Use,0,Website,4.5
+PCL11046,Individual,Male,USA,North America,1997-10-08,Both,1,Social Media,
+PCL11047,Corporate,Non-Binary,Singapore,Asia Pacific,1966-05-21,Investment,0,Website,4.2
+PCL11048,Individual,Male,UK,Europe,1997-02-04,Personal Use,1,Word of Mouth,
+PCL11049,Individual,Female,USA,North America,1969-02-27,Investment,0,Website,5.0
+PCL11050,Individual,Male,France,Europe,1982-09-07,Investment,1,Agent Referral,
+PCL11051,Individual,Female,USA,North America,2001-01-12,Personal Use,0,,3.2
+PCL11052,Individual,Male,USA,North America,1959-02-26,Investment,1,Word of Mouth,4.7
+PCL11053,Individual,Female,Singapore,Asia Pacific,1972-01-11,Personal Use,1,Social Media,4.4
+PCL11054,Corporate,Male,USA,North America,1977-04-27,Investment,0,Agent Referral,4.0
+PCL11055,Corporate,Female,UAE,Middle East,1991-02-02,Both,1,Event/Expo,
+PCL11056,Corporate,Male,Singapore,Asia Pacific,1960-06-28,Investment,0,Agent Referral,3.9
+PCL11057,Corporate,Male,UAE,Middle East,1977-12-09,Investment,1,Agent Referral,4.2
+PCL11058,Corporate,Male,UK,Europe,1985-05-17,Both,1,Event/Expo,4.8
+PCL11059,Corporate,Male,UAE,Middle East,1971-03-08,Investment,0,Word of Mouth,4.2
+PCL11060,Individual,Female,Australia,Asia Pacific,1990-12-02,Personal Use,1,Agent Referral,3.4
+PCL11061,Individual,Male,Australia,Asia Pacific,1997-02-03,Personal Use,1,Website,4.1
+PCL11062,Corporate,Male,France,Europe,1967-04-01,Investment,0,Event/Expo,3.7
+PCL11063,Individual,Male,UAE,Middle East,1968-02-27,Investment,0,Agent Referral,4.8
+PCL11064,Individual,Female,UK,Europe,1994-11-27,Personal Use,1,Agent Referral,2.6
+PCL11065,Individual,Male,UAE,Middle East,1966-07-09,Investment,0,Agent Referral,4.0
+PCL11066,Individual,Male,India,South Asia,2001-02-27,Personal Use,1,Social Media,2.9
+PCL11067,Individual,Female,UK,Europe,1995-11-11,Personal Use,1,Social Media,2.8
+PCL11068,Corporate,Female,China,Asia Pacific,1988-08-23,Both,1,,4.8
+PCL11069,Corporate,Male,Germany,Europe,1968-01-04,Personal Use,1,Agent Referral,3.7
+PCL11070,Corporate,Male,USA,North America,1976-03-11,Investment,0,Word of Mouth,4.1
+PCL11071,Individual,Female,Singapore,Asia Pacific,1968-04-30,Investment,1,Word of Mouth,4.2
+PCL11072,Individual,,India,South Asia,1997-04-26,Personal Use,0,,3.9
+PCL11073,Individual,Male,Australia,Asia Pacific,2001-10-19,Investment,0,Event/Expo,3.6
+PCL11074,Individual,Male,UK,Europe,1989-12-16,Personal Use,1,Website,2.8
+PCL11075,Individual,Male,Australia,Asia Pacific,1994-08-11,Investment,1,Email Campaign,4.2
+PCL11076,Individual,Male,Australia,Asia Pacific,1993-04-03,Both,1,Agent Referral,3.3
+PCL11077,Individual,Female,USA,North America,1984-11-04,Investment,0,Agent Referral,3.4
+PCL11078,Individual,Male,China,Asia Pacific,1971-09-19,Personal Use,0,Social Media,4.0
+PCL11079,Individual,Male,USA,North America,2001-10-08,Personal Use,1,Website,4.5
+PCL11080,Individual,Female,USA,North America,1971-07-30,Both,0,Agent Referral,4.6
+PCL11081,Individual,Male,USA,North America,1956-12-12,Investment,0,Word of Mouth,4.5
+PCL11082,Individual,Male,UK,Europe,2001-11-07,Personal Use,1,Website,3.4
+PCL11083,Individual,Female,France,Europe,1962-01-03,Investment,0,Website,4.5
+PCL11084,Individual,Female,Australia,Asia Pacific,1994-03-29,Investment,0,,4.8
+PCL11085,Corporate,Male,Germany,Europe,1985-12-19,Investment,1,Word of Mouth,4.1
+PCL11086,Individual,Male,France,Europe,1982-01-26,Both,0,Website,4.7
+PCL11087,Individual,Female,Singapore,Asia Pacific,1979-04-13,Investment,0,Event/Expo,4.7
+PCL11088,Corporate,Male,France,Europe,1969-05-28,Personal Use,1,Social Media,4.7
+PCL11089,Individual,Male,USA,North America,1991-08-29,Personal Use,1,Website,3.4
+PCL11090,Individual,Male,Canada,North America,1998-12-15,Personal Use,1,Social Media,3.5
+PCL11091,Individual,Male,Canada,North America,1992-03-14,Personal Use,0,Website,3.6
+PCL11092,Corporate,Male,UK,Europe,1965-01-16,Investment,0,Social Media,4.2
+PCL11093,Corporate,Male,UK,Europe,1977-12-17,Investment,1,Website,4.3
+PCL11094,Corporate,Male,UAE,Middle East,1965-07-28,Investment,0,Social Media,4.2
+PCL11095,Corporate,Male,USA,North America,1977-02-03,Investment,0,Social Media,4.3
+PCL11096,Corporate,Male,UK,Europe,1993-05-15,Investment,0,Social Media,3.9
+PCL11097,Individual,Male,USA,North America,1998-04-02,Personal Use,0,Email Campaign,3.6
+PCL11098,Corporate,Male,USA,North America,1985-07-09,Investment,0,Agent Referral,2.9
+PCL11099,Corporate,Male,UAE,Middle East,1979-07-08,Investment,0,Agent Referral,4.4
+PCL11100,Corporate,Female,USA,North America,1976-07-14,Investment,0,Agent Referral,4.4
+PCL11101,Corporate,Female,Germany,Europe,1971-08-12,Investment,1,Agent Referral,4.4
+PCL11102,Individual,Male,UAE,Middle East,1979-10-12,Both,1,Website,3.7
+PCL11103,Individual,Male,Canada,North America,1994-11-20,Personal Use,1,Website,4.9
+PCL11104,Individual,Male,France,Europe,1973-08-08,Investment,1,Agent Referral,4.6
+PCL11105,Individual,Male,India,South Asia,1992-05-28,Personal Use,1,Event/Expo,4.3
+PCL11106,Corporate,Male,UAE,Middle East,1977-03-02,Investment,0,Agent Referral,3.4
+PCL11107,Individual,Female,UAE,Middle East,1983-01-02,Investment,1,Agent Referral,4.5
+PCL11108,Individual,Male,UAE,Middle East,1974-03-02,Both,0,Agent Referral,3.7
+PCL11109,Individual,Male,USA,North America,1997-01-10,Personal Use,1,Website,3.2
+PCL11110,Corporate,Male,Singapore,Asia Pacific,1971-12-20,Investment,0,Website,4.9
+PCL11111,Individual,Male,Singapore,Asia Pacific,1964-05-28,Both,1,,4.1
+PCL11112,Individual,Female,USA,North America,1973-01-16,Investment,0,Agent Referral,4.7
+PCL11113,Individual,Female,Australia,Asia Pacific,1995-12-02,Personal Use,1,Agent Referral,4.1
+PCL11114,Individual,Male,France,Europe,1961-05-13,Both,0,Agent Referral,4.7
+PCL11115,Corporate,Male,Singapore,Asia Pacific,1976-11-29,Investment,1,Word of Mouth,4.0
+PCL11116,Individual,Male,India,South Asia,1998-01-28,Personal Use,1,,3.8
+PCL11117,Individual,Male,USA,North America,1967-12-23,Investment,0,Agent Referral,5.0
+PCL11118,Individual,Male,Singapore,Asia Pacific,1970-05-17,Both,1,Agent Referral,4.2
+PCL11119,Individual,Female,UK,Europe,1978-06-12,Investment,1,Social Media,4.7
+PCL11120,Individual,Female,Australia,Asia Pacific,1994-03-14,Personal Use,1,Email Campaign,4.2
+PCL11121,Individual,Male,Canada,North America,1992-07-04,Personal Use,1,Social Media,4.3
+PCL11122,Corporate,Female,UK,Europe,1992-10-03,Investment,1,Agent Referral,4.5
+PCL11123,Corporate,Male,UK,Europe,1967-01-05,Investment,0,Website,4.2
+PCL11124,Individual,Female,USA,North America,1993-02-05,Investment,1,Website,2.9
+PCL11125,Corporate,Female,USA,North America,1982-09-05,Investment,0,Agent Referral,4.7
+PCL11126,Corporate,Male,UAE,Middle East,1975-07-24,Both,1,Agent Referral,3.3
+PCL11127,Corporate,Female,USA,North America,1981-12-15,Investment,0,Word of Mouth,4.1
+PCL11128,Corporate,Male,Singapore,Asia Pacific,1989-09-04,Investment,0,,3.5
+PCL11129,Individual,Male,USA,North America,1983-01-01,Investment,1,Agent Referral,4.2
+PCL11130,Individual,Male,Singapore,Asia Pacific,1980-10-30,Investment,0,Agent Referral,4.4
+PCL11131,Individual,,USA,North America,1955-06-25,Both,0,Word of Mouth,4.7
+PCL11132,Individual,Male,UK,Europe,1967-04-06,Investment,0,Social Media,4.4
+PCL11133,Corporate,Male,USA,North America,1992-02-23,Investment,0,Email Campaign,4.7
+PCL11134,Corporate,Male,China,Asia Pacific,1967-03-25,Investment,0,Email Campaign,4.4
+PCL11135,Individual,Male,UK,Europe,1994-12-12,Personal Use,1,Website,3.5
+PCL11136,Individual,Male,UK,Europe,1979-07-15,Investment,0,Agent Referral,4.9
+PCL11137,Corporate,Female,USA,North America,1976-06-28,Both,0,Website,4.8
+PCL11138,Individual,Male,USA,North America,1975-08-07,Personal Use,0,Website,4.2
+PCL11139,Individual,Male,UK,Europe,1969-02-04,Investment,0,Word of Mouth,4.5
+PCL11140,Individual,Female,USA,North America,1967-09-02,Investment,0,Agent Referral,
+PCL11141,Individual,Male,UAE,Middle East,1958-05-18,Investment,0,Agent Referral,4.5
+PCL11142,Corporate,Female,UAE,Middle East,1969-05-29,Investment,0,Social Media,4.6
+PCL11143,Individual,Male,France,Europe,1974-07-15,Investment,0,Word of Mouth,4.6
+PCL11144,Individual,Male,UAE,Middle East,1971-10-28,Both,0,Event/Expo,4.3
+PCL11145,Corporate,Male,UK,Europe,1964-03-03,Investment,1,Email Campaign,3.8
+PCL11146,Corporate,Male,China,Asia Pacific,1963-03-11,Investment,1,Agent Referral,4.2
+PCL11147,Corporate,Female,UAE,Middle East,1976-11-26,Investment,0,Event/Expo,3.4
+PCL11148,Corporate,Male,UAE,Middle East,1980-12-20,Both,0,Agent Referral,3.2
+PCL11149,Individual,Male,UAE,Middle East,1983-04-24,Investment,0,Event/Expo,5.0
+PCL11150,Individual,Female,France,Europe,1965-01-09,Investment,0,Website,4.3
+PCL11151,Individual,Female,UK,Europe,1997-01-13,Personal Use,1,Social Media,3.0
+PCL11152,Individual,,UAE,Middle East,1966-08-09,Investment,0,Event/Expo,3.1
+PCL11153,Corporate,Female,UK,Europe,1992-06-25,Investment,0,Website,3.6
+PCL11154,Individual,Female,UK,Europe,1989-02-22,Personal Use,1,Social Media,
+PCL11155,Individual,Non-Binary,USA,North America,1994-07-18,Personal Use,1,Agent Referral,4.6
+PCL11156,Corporate,Female,Singapore,Asia Pacific,1980-12-29,Both,0,Word of Mouth,4.7
+PCL11157,Individual,Male,France,Europe,1966-06-07,Both,1,Agent Referral,4.4
+PCL11158,Individual,Female,Canada,North America,1995-09-02,Both,1,Agent Referral,5.0
+PCL11159,Individual,Male,USA,North America,2000-10-20,Personal Use,1,Social Media,4.2
+PCL11160,Individual,Male,UK,Europe,1977-07-14,Investment,0,Word of Mouth,4.5
+PCL11161,Corporate,Female,Singapore,Asia Pacific,1982-05-28,Investment,1,Website,3.0
+PCL11162,Individual,Male,Canada,North America,1991-05-23,Personal Use,0,Social Media,5.0
+PCL11163,Individual,,UAE,Middle East,1970-11-26,Investment,0,Agent Referral,3.5
+PCL11164,Individual,Female,UAE,Middle East,1972-03-09,Investment,0,Email Campaign,3.4
+PCL11165,Corporate,Male,USA,North America,1964-09-21,Investment,1,Website,4.4
+PCL11166,Individual,Female,India,South Asia,1990-08-02,Investment,0,Website,5.0
+PCL11167,Individual,Female,China,Asia Pacific,1980-11-25,Investment,0,Word of Mouth,4.9
+PCL11168,Individual,Female,Canada,North America,1989-12-17,Personal Use,0,Social Media,3.9
+PCL11169,Individual,Male,UAE,Middle East,1962-10-18,Personal Use,1,Website,4.5
+PCL11170,Individual,Male,India,South Asia,1997-12-24,Personal Use,1,Website,4.1
+PCL11171,Corporate,Male,USA,North America,1963-10-18,Investment,0,Agent Referral,4.6
+PCL11172,Individual,,UAE,Middle East,1959-07-03,Investment,0,Email Campaign,4.3
+PCL11173,Individual,Male,UK,Europe,1982-10-02,Both,1,Agent Referral,4.3
+PCL11174,Individual,Female,UK,Europe,1997-04-23,Personal Use,1,Agent Referral,3.6
+PCL11175,Corporate,Female,USA,North America,1988-01-02,Investment,0,Agent Referral,3.5
+PCL11176,Corporate,Male,UK,Europe,1969-05-11,Investment,0,Website,3.8
+PCL11177,Corporate,Female,USA,North America,1982-08-08,Investment,0,Event/Expo,3.4
+PCL11178,Individual,Female,India,South Asia,1993-09-02,Personal Use,1,Website,3.5
+PCL11179,Individual,Non-Binary,Australia,Asia Pacific,1992-04-16,Personal Use,1,Social Media,3.0
+PCL11180,Individual,Female,Australia,Asia Pacific,1992-11-22,Personal Use,1,Website,2.9
+PCL11181,Individual,Male,UAE,Middle East,1988-08-01,Investment,0,Event/Expo,4.3
+PCL11182,Individual,,Singapore,Asia Pacific,1975-04-11,Investment,1,Agent Referral,4.9
+PCL11183,Individual,Male,Canada,North America,1995-12-09,Investment,1,Website,4.2
+PCL11184,Corporate,Male,USA,North America,1970-03-04,Investment,1,Agent Referral,3.1
+PCL11185,Individual,Female,Canada,North America,1998-07-13,Personal Use,0,Social Media,3.0
+PCL11186,Corporate,Female,UK,Europe,1977-06-02,Investment,1,Social Media,4.4
+PCL11187,Corporate,Male,UK,Europe,1978-02-22,Investment,0,Agent Referral,
+PCL11188,Corporate,Female,UAE,Middle East,1983-10-05,Investment,1,Website,3.8
+PCL11189,Individual,Male,India,South Asia,2000-03-26,Both,1,Social Media,3.9
+PCL11190,Corporate,Male,Singapore,Asia Pacific,1966-12-02,Investment,0,Word of Mouth,3.7
+PCL11191,Corporate,Male,UAE,Middle East,1960-12-05,Investment,0,Word of Mouth,4.6
+PCL11192,Corporate,Female,UAE,Middle East,1993-09-11,Investment,0,Website,3.2
+PCL11193,Corporate,Non-Binary,UAE,Middle East,1970-05-02,Investment,0,Website,3.6
+PCL11194,Corporate,Female,USA,North America,1970-07-16,Investment,1,Website,4.1
+PCL11195,Individual,Male,USA,North America,1967-01-09,Both,0,Email Campaign,4.1
+PCL11196,Individual,Female,UAE,Middle East,1976-01-06,Investment,1,Event/Expo,4.4
+PCL11197,Individual,Male,UK,Europe,1995-03-07,Personal Use,0,Website,3.6
+PCL11198,Corporate,Male,Singapore,Asia Pacific,1968-01-27,Investment,0,Word of Mouth,4.8
+PCL11199,Individual,Male,USA,North America,1973-02-14,Investment,0,Event/Expo,
+PCL11200,Individual,Male,USA,North America,1967-03-01,Investment,0,Agent Referral,4.9
+PCL11201,Individual,Male,UK,Europe,1976-12-08,Investment,0,Agent Referral,4.3
+PCL11202,Corporate,Male,USA,North America,1980-02-15,Investment,0,Word of Mouth,4.0
+PCL11203,Individual,Male,UK,Europe,1980-02-06,Investment,1,Event/Expo,4.3
+PCL11204,Individual,Male,UK,Europe,1966-02-03,Investment,0,Word of Mouth,4.8
+PCL11205,Individual,Male,Canada,North America,1994-04-19,Investment,1,Word of Mouth,3.6
+PCL11206,Individual,Female,USA,North America,2001-11-02,Investment,1,Agent Referral,3.6
+PCL11207,Individual,Female,UK,Europe,1990-07-20,Personal Use,0,Agent Referral,3.2
+PCL11208,Corporate,Female,UK,Europe,1980-02-16,Both,1,Agent Referral,3.9
+PCL11209,Individual,Non-Binary,India,South Asia,1998-09-06,Personal Use,1,Social Media,2.8
+PCL11210,Individual,Male,Singapore,Asia Pacific,1980-01-27,Investment,0,Social Media,5.0
+PCL11211,Individual,Male,UAE,Middle East,1969-11-30,Investment,1,Email Campaign,3.6
+PCL11212,Individual,Male,Australia,Asia Pacific,1994-02-22,Personal Use,0,Social Media,3.2
+PCL11213,Corporate,Male,UK,Europe,1979-08-06,Investment,0,Social Media,3.5
+PCL11214,Individual,Male,USA,North America,1974-01-12,Investment,0,Agent Referral,4.6
+PCL11215,Individual,Male,India,South Asia,1993-12-06,Personal Use,1,Word of Mouth,3.4
+PCL11216,Corporate,Male,Germany,Europe,1981-08-23,Investment,0,Website,4.5
+PCL11217,Individual,Male,USA,North America,1959-09-04,Investment,0,Website,3.9
+PCL11218,Individual,Male,USA,North America,1962-10-04,Both,0,Website,4.7
+PCL11219,Individual,Female,USA,North America,1958-11-23,Investment,0,Agent Referral,4.3
+PCL11220,Individual,Male,UK,Europe,1961-06-05,Personal Use,1,Social Media,
+PCL11221,Corporate,Male,UK,Europe,1968-08-16,Investment,1,Agent Referral,3.3
+PCL11222,Corporate,Non-Binary,Singapore,Asia Pacific,1981-08-08,Investment,0,Event/Expo,4.4
+PCL11223,Individual,Male,Australia,Asia Pacific,1997-11-21,Personal Use,1,Agent Referral,4.0
+PCL11224,Individual,Male,China,Asia Pacific,1965-06-22,Investment,1,Word of Mouth,4.4
+PCL11225,Individual,Male,Singapore,Asia Pacific,1975-12-08,Investment,0,Agent Referral,4.1
+PCL11226,Corporate,,Singapore,Asia Pacific,1977-11-09,Investment,0,Event/Expo,4.1
+PCL11227,Individual,Male,USA,North America,1980-04-18,Investment,0,Word of Mouth,4.6
+PCL11228,Individual,Non-Binary,Singapore,Asia Pacific,1955-12-14,Investment,1,Agent Referral,4.6
+PCL11229,Individual,Male,UK,Europe,1957-11-12,Both,0,Email Campaign,4.9
+PCL11230,Corporate,Male,USA,North America,1969-03-11,Investment,0,Website,5.0
+PCL11231,Individual,Male,UK,Europe,1969-07-24,Investment,1,Agent Referral,3.9
+PCL11232,Individual,Female,Canada,North America,1997-10-12,Investment,0,Social Media,2.8
+PCL11233,Individual,Male,USA,North America,1993-03-05,Personal Use,0,Social Media,3.5
+PCL11234,Corporate,Female,UK,Europe,1975-12-20,Investment,0,Agent Referral,5.0
+PCL11235,Individual,Male,China,Asia Pacific,1984-02-03,Personal Use,0,Social Media,3.8
+PCL11236,Individual,Male,UAE,Middle East,1983-08-11,Both,0,Event/Expo,5.0
+PCL11237,Individual,Male,UAE,Middle East,1958-10-13,Both,1,Social Media,5.0
+PCL11238,Individual,Male,USA,North America,1959-08-24,Investment,0,Website,4.4
+PCL11239,Individual,Male,UAE,Middle East,1978-12-18,Investment,0,Word of Mouth,4.5
+PCL11240,Individual,Female,USA,North America,1983-12-26,Investment,0,Event/Expo,5.0
+PCL11241,Individual,Male,India,South Asia,1994-07-14,Personal Use,1,,3.4
+PCL11242,Corporate,Male,UAE,Middle East,1969-12-13,Investment,0,Website,4.1
+PCL11243,Corporate,Male,UK,Europe,1972-06-20,Investment,1,Agent Referral,3.9
+PCL11244,Corporate,Male,UAE,Middle East,1977-05-26,Both,1,Word of Mouth,4.3
+PCL11245,Individual,Female,Canada,North America,1998-10-09,Personal Use,0,Agent Referral,3.2
+PCL11246,Individual,Female,Singapore,Asia Pacific,1970-06-16,Investment,0,Agent Referral,3.6
+PCL11247,Corporate,Male,Germany,Europe,1969-05-19,Investment,1,Event/Expo,3.9
+PCL11248,Individual,Male,Australia,Asia Pacific,1992-07-22,Personal Use,1,Social Media,3.1
+PCL11249,Individual,Non-Binary,USA,North America,2001-08-19,Personal Use,1,Social Media,
+PCL11250,Individual,Male,Canada,North America,1998-11-22,Both,1,Social Media,2.7
+PCL11251,Individual,Male,USA,North America,1997-04-16,Personal Use,1,Email Campaign,3.8
+PCL11252,Individual,Female,UAE,Middle East,1952-10-20,Investment,0,,4.9
+PCL11253,Individual,Male,UK,Europe,1976-12-07,Investment,0,Website,4.0
+PCL11254,Individual,Male,UK,Europe,1980-11-04,Investment,0,Word of Mouth,4.4
+PCL11255,Individual,Male,USA,North America,1994-06-14,Personal Use,1,Social Media,4.3
+PCL11256,Individual,Male,India,South Asia,1998-02-15,Personal Use,0,Event/Expo,2.9
+PCL11257,Individual,Male,India,South Asia,1996-03-25,Personal Use,1,Email Campaign,4.6
+PCL11258,Individual,Male,Singapore,Asia Pacific,1967-02-04,Investment,1,Agent Referral,4.7
+PCL11259,Individual,Female,USA,North America,1958-12-10,Investment,0,Agent Referral,4.4
+PCL11260,Corporate,Male,USA,North America,1976-12-15,Personal Use,0,Agent Referral,3.9
+PCL11261,Corporate,Male,UK,Europe,1973-12-23,Investment,0,Social Media,4.5
+PCL11262,Individual,Female,UK,Europe,1980-08-09,Investment,0,Social Media,4.2
+PCL11263,Individual,Male,India,South Asia,1991-03-02,Personal Use,0,Website,3.9
+PCL11264,Individual,Non-Binary,UK,Europe,1966-08-03,Investment,1,Word of Mouth,3.7
+PCL11265,Corporate,Male,USA,North America,1966-06-09,Both,1,Social Media,4.3
+PCL11266,Individual,Male,Singapore,Asia Pacific,1981-10-17,Personal Use,0,Event/Expo,3.5
+PCL11267,Individual,Male,USA,North America,1959-09-06,Investment,1,Agent Referral,4.1
+PCL11268,Corporate,Male,Singapore,Asia Pacific,1973-09-17,Investment,1,Website,3.7
+PCL11269,Individual,Male,USA,North America,1993-04-28,Personal Use,1,Event/Expo,3.2
+PCL11270,Corporate,Male,China,Asia Pacific,1988-05-10,Both,0,Email Campaign,4.8
+PCL11271,Individual,Male,UK,Europe,1974-12-15,Both,1,Social Media,4.7
+PCL11272,Individual,Male,UK,Europe,1968-05-11,Investment,0,Social Media,4.5
+PCL11273,Corporate,Female,USA,North America,1963-07-07,Personal Use,0,Event/Expo,3.7
+PCL11274,Individual,Female,UK,Europe,1999-02-15,Personal Use,1,Event/Expo,3.4
+PCL11275,Individual,Female,Australia,Asia Pacific,1990-09-02,Personal Use,1,Agent Referral,4.3
+PCL11276,Individual,Male,India,South Asia,1989-06-09,Personal Use,1,Website,3.7
+PCL11277,Individual,Male,UAE,Middle East,1968-04-16,Investment,0,Social Media,5.0
+PCL11278,Corporate,Male,Germany,Europe,1990-03-04,Investment,1,Event/Expo,4.1
+PCL11279,Corporate,Male,UAE,Middle East,1974-10-17,Both,1,Agent Referral,4.3
+PCL11280,Individual,Male,Australia,Asia Pacific,2001-02-27,Personal Use,1,Website,3.4
+PCL11281,Individual,Non-Binary,Canada,North America,1993-06-27,Investment,1,Website,3.7
+PCL11282,Corporate,,UK,Europe,1970-01-20,Both,0,Agent Referral,4.1
+PCL11283,Individual,Female,Singapore,Asia Pacific,1970-03-14,Investment,0,Agent Referral,4.6
+PCL11284,Individual,Male,UK,Europe,1995-05-11,Personal Use,0,Event/Expo,4.2
+PCL11285,Corporate,Non-Binary,UK,Europe,1969-06-07,Investment,0,Word of Mouth,3.8
+PCL11286,Individual,Female,Australia,Asia Pacific,2000-04-09,Personal Use,0,Word of Mouth,2.8
+PCL11287,Corporate,Female,UAE,Middle East,1979-10-29,Investment,0,Email Campaign,3.0
+PCL11288,Corporate,,USA,North America,1977-03-28,Investment,0,Word of Mouth,4.5
+PCL11289,Individual,Female,India,South Asia,1989-01-16,Both,1,Event/Expo,2.9
+PCL11290,Corporate,Male,Singapore,Asia Pacific,1979-05-01,Investment,0,,3.1
+PCL11291,Individual,Female,USA,North America,2001-08-27,Both,1,Social Media,3.8
+PCL11292,Individual,Female,UK,Europe,1991-10-16,Personal Use,1,Website,5.0
+PCL11293,Individual,Female,UK,Europe,1999-06-23,Personal Use,1,Website,3.6
+PCL11294,Individual,Male,France,Europe,1954-06-11,Investment,0,Website,4.9
+PCL11295,Corporate,Female,Singapore,Asia Pacific,1989-07-28,Investment,1,Event/Expo,3.9
+PCL11296,Individual,Female,UAE,Middle East,1956-01-18,Investment,1,Agent Referral,4.6
+PCL11297,Individual,Female,UAE,Middle East,1974-07-11,Investment,0,Word of Mouth,4.9
+PCL11298,Individual,Male,USA,North America,1968-03-19,Investment,1,Email Campaign,4.1
+PCL11299,Individual,Male,Canada,North America,1996-02-01,Investment,1,Social Media,3.8
+PCL11300,Individual,Male,Canada,North America,2001-06-05,Personal Use,0,Email Campaign,3.8
+PCL11301,Corporate,Male,UK,Europe,1963-05-12,Investment,1,Agent Referral,3.9
+PCL11302,Individual,Male,USA,North America,1958-02-09,Investment,0,Agent Referral,4.9
+PCL11303,Individual,Female,Canada,North America,1992-03-16,Both,0,Email Campaign,3.5
+PCL11304,Individual,Male,Singapore,Asia Pacific,1977-05-09,Investment,1,Word of Mouth,3.8
+PCL11305,Corporate,Male,USA,North America,1957-06-01,Investment,0,Agent Referral,4.8
+PCL11306,Corporate,Female,China,Asia Pacific,1983-03-04,Both,0,Agent Referral,3.8
+PCL11307,Individual,Female,UK,Europe,1967-01-26,Personal Use,0,,4.6
+PCL11308,Corporate,Male,USA,North America,1968-01-13,Investment,1,Website,3.9
+PCL11309,Individual,Female,UAE,Middle East,1979-11-13,Personal Use,0,Agent Referral,4.9
+PCL11310,Corporate,Male,UK,Europe,1967-03-15,Investment,0,Word of Mouth,4.4
+PCL11311,Individual,Male,UAE,Middle East,1976-10-20,Investment,1,Word of Mouth,4.6
+PCL11312,Corporate,Male,UAE,Middle East,1973-08-25,Investment,0,,4.6
+PCL11313,Corporate,Male,France,Europe,1978-07-29,Personal Use,0,Website,5.0
+PCL11314,Individual,Male,UAE,Middle East,1979-04-18,Investment,1,Agent Referral,4.5
+PCL11315,Individual,Male,Singapore,Asia Pacific,1984-11-25,Investment,1,Agent Referral,4.2
+PCL11316,Individual,Male,Australia,Asia Pacific,1993-01-17,Personal Use,1,Word of Mouth,2.8
+PCL11317,Individual,Male,UK,Europe,1957-11-06,Personal Use,1,Agent Referral,4.3
+PCL11318,Corporate,Male,UAE,Middle East,1974-01-04,Investment,1,Email Campaign,
+PCL11319,Individual,Male,UK,Europe,1989-04-18,Personal Use,1,Website,3.2
+PCL11320,Individual,Male,India,South Asia,1992-10-28,Personal Use,1,Email Campaign,3.5
+PCL11321,Individual,Male,Australia,Asia Pacific,1997-11-05,Personal Use,0,,3.6
+PCL11322,Individual,Male,India,South Asia,2001-10-20,Personal Use,1,Social Media,3.9
+PCL11323,Individual,Male,India,South Asia,1996-10-19,Personal Use,1,Website,3.6
+PCL11324,Individual,Female,Canada,North America,2000-05-04,Personal Use,1,Social Media,3.9
+PCL11325,Individual,Male,Canada,North America,2000-11-26,Personal Use,1,Word of Mouth,3.6
+PCL11326,Individual,Male,France,Europe,1957-07-06,Investment,0,Website,4.0
+PCL11327,Individual,Female,Australia,Asia Pacific,2001-11-29,Investment,0,Word of Mouth,3.0
+PCL11328,Individual,,UK,Europe,1968-11-23,Both,0,Website,4.6
+PCL11329,Corporate,Male,USA,North America,1979-10-18,Investment,1,Agent Referral,3.3
+PCL11330,Corporate,Male,Singapore,Asia Pacific,1980-08-20,Investment,1,Agent Referral,4.2
+PCL11331,Corporate,Female,Singapore,Asia Pacific,1966-04-21,Investment,1,Event/Expo,4.7
+PCL11332,Individual,Female,Singapore,Asia Pacific,1969-06-25,Investment,0,Agent Referral,4.8
+PCL11333,Individual,Non-Binary,UAE,Middle East,1986-09-02,Both,0,Event/Expo,4.1
+PCL11334,Individual,Male,UAE,Middle East,1972-01-01,Both,0,Agent Referral,4.9
+PCL11335,Corporate,Male,Singapore,Asia Pacific,1962-10-28,Investment,0,,4.3
+PCL11336,Individual,,France,Europe,1962-01-17,Personal Use,0,Agent Referral,4.5
+PCL11337,Corporate,Female,UK,Europe,1968-03-12,Investment,0,Word of Mouth,4.4
+PCL11338,Individual,Male,USA,North America,1990-12-04,Personal Use,1,Social Media,3.4
+PCL11339,Corporate,Male,UAE,Middle East,1962-07-15,Investment,0,Agent Referral,4.0
+PCL11340,Corporate,Male,UAE,Middle East,1987-02-11,Both,1,Agent Referral,4.0
+PCL11341,Corporate,Female,UAE,Middle East,1960-12-30,Investment,0,,4.6
+PCL11342,Individual,Female,USA,North America,1959-12-10,Investment,0,Agent Referral,4.2
+PCL11343,Corporate,Male,USA,North America,1987-09-29,Investment,0,Event/Expo,4.4
+PCL11344,Individual,Male,Australia,Asia Pacific,1992-05-04,Personal Use,1,Email Campaign,4.3
+PCL11345,Individual,Male,USA,North America,1959-12-06,Investment,0,Agent Referral,4.7
+PCL11346,Individual,Male,Canada,North America,1990-12-12,Personal Use,0,Social Media,2.7
+PCL11347,Individual,Male,India,South Asia,2000-10-28,Personal Use,1,Email Campaign,2.1
+PCL11348,Individual,Male,Singapore,Asia Pacific,1965-11-18,Investment,0,Agent Referral,4.9
+PCL11349,Individual,Male,India,South Asia,1998-03-07,Personal Use,1,Website,2.8
+PCL11350,Corporate,Male,Germany,Europe,1985-09-20,Investment,1,Agent Referral,3.8
+PCL11351,Individual,Male,Australia,Asia Pacific,1994-12-13,Personal Use,1,Email Campaign,2.9
+PCL11352,Corporate,Male,UK,Europe,1972-09-25,Investment,1,Agent Referral,3.0
+PCL11353,Individual,Female,India,South Asia,2001-10-19,Personal Use,1,Social Media,3.9
+PCL11354,Individual,Male,Canada,North America,2001-08-17,Personal Use,1,Social Media,4.1
+PCL11355,Individual,Male,UK,Europe,1999-11-29,Personal Use,1,Social Media,3.3
+PCL11356,Individual,Male,UK,Europe,1972-09-07,Investment,1,Agent Referral,2.9
+PCL11357,Individual,Female,UK,Europe,1991-02-26,Personal Use,1,Website,3.3
+PCL11358,Corporate,Female,China,Asia Pacific,1982-09-03,Investment,1,Event/Expo,4.4
+PCL11359,Individual,Male,India,South Asia,2000-01-06,Personal Use,1,Email Campaign,2.7
+PCL11360,Corporate,Female,USA,North America,1968-11-15,Both,1,Website,4.3
+PCL11361,Individual,Male,Singapore,Asia Pacific,1971-08-21,Both,0,Agent Referral,4.6
+PCL11362,Individual,Male,India,South Asia,1991-10-24,Personal Use,1,Word of Mouth,3.9
+PCL11363,Individual,Female,UK,Europe,1991-07-23,Personal Use,1,Website,3.7
+PCL11364,Corporate,Male,UAE,Middle East,1981-02-03,Both,1,Website,3.4
+PCL11365,Individual,Male,UK,Europe,1975-04-23,Investment,0,Website,4.8
+PCL11366,Corporate,Male,UK,Europe,1966-07-05,Investment,0,Agent Referral,4.1
+PCL11367,Corporate,Non-Binary,UAE,Middle East,1985-03-13,Investment,0,Agent Referral,3.9
+PCL11368,Individual,Male,India,South Asia,1993-05-09,Personal Use,0,Email Campaign,3.0
+PCL11369,Individual,Male,India,South Asia,1992-03-29,Personal Use,1,Website,3.3
+PCL11370,Corporate,Male,Germany,Europe,1975-05-08,Personal Use,0,Word of Mouth,3.5
+PCL11371,Individual,Male,UK,Europe,1997-11-26,Personal Use,1,Email Campaign,3.5
+PCL11372,Individual,Female,Canada,North America,1993-12-30,Investment,1,Website,4.6
+PCL11373,Individual,Female,Canada,North America,2001-06-04,Personal Use,1,Website,2.8
+PCL11374,Individual,Male,France,Europe,1967-04-17,Investment,1,Word of Mouth,4.1
+PCL11375,Corporate,Male,China,Asia Pacific,1988-10-04,Both,0,Word of Mouth,4.9
+PCL11376,Individual,Female,Australia,Asia Pacific,1999-08-14,Personal Use,0,Social Media,3.5
+PCL11377,Individual,Female,India,South Asia,1999-04-18,Personal Use,1,,3.2
+PCL11378,Corporate,,UAE,Middle East,1971-10-21,Investment,0,Agent Referral,4.4
+PCL11379,Individual,Male,Singapore,Asia Pacific,1980-01-09,Investment,1,Social Media,3.9
+PCL11380,Individual,Male,UAE,Middle East,1987-12-03,Both,0,Agent Referral,5.0
+PCL11381,Individual,Male,France,Europe,1973-06-28,Both,0,Website,4.8
+PCL11382,Individual,,Singapore,Asia Pacific,1977-06-20,Personal Use,0,Word of Mouth,4.5
+PCL11383,Corporate,Male,UK,Europe,1969-07-02,Investment,1,Agent Referral,5.0
+PCL11384,Individual,Female,USA,North America,1971-06-24,Investment,1,Agent Referral,
+PCL11385,Individual,Male,India,South Asia,1999-04-28,Personal Use,1,Social Media,4.0
+PCL11386,Individual,Female,India,South Asia,1992-01-18,Personal Use,0,Website,3.8
+PCL11387,Corporate,Non-Binary,UK,Europe,1972-12-23,Investment,1,Agent Referral,4.9
+PCL11388,Individual,Female,Australia,Asia Pacific,1998-02-07,Personal Use,1,Website,4.5
+PCL11389,Corporate,Female,Germany,Europe,1987-09-28,Investment,0,Agent Referral,3.9
+PCL11390,Corporate,Non-Binary,UK,Europe,1961-11-06,Investment,1,Agent Referral,3.8
+PCL11391,Corporate,Male,UAE,Middle East,1979-06-27,Investment,0,Website,4.1
+PCL11392,Individual,Male,Australia,Asia Pacific,1998-06-13,Personal Use,1,Agent Referral,3.2
+PCL11393,Individual,Female,UAE,Middle East,1978-05-31,Investment,0,Agent Referral,5.0
+PCL11394,Corporate,Male,Singapore,Asia Pacific,1977-10-16,Investment,1,Event/Expo,4.3
+PCL11395,Individual,Male,UAE,Middle East,1984-03-13,Investment,0,Social Media,
+PCL11396,Corporate,Male,Singapore,Asia Pacific,1971-12-29,Investment,1,Website,4.0
+PCL11397,Individual,Female,UK,Europe,1997-09-14,Personal Use,1,Agent Referral,2.8
+PCL11398,Corporate,Female,UAE,Middle East,1972-11-23,Investment,0,Word of Mouth,3.7
+PCL11399,Corporate,Female,UAE,Middle East,1965-03-19,Investment,0,Agent Referral,4.5
+PCL11400,Individual,Male,USA,North America,1989-06-27,Personal Use,1,Website,3.2
+PCL11401,Individual,Male,UAE,Middle East,1960-10-29,Personal Use,1,Website,4.3
+PCL11402,Individual,Male,India,South Asia,1995-07-08,Personal Use,0,Website,3.9
+PCL11403,Individual,Male,UK,Europe,1960-01-22,Investment,1,,5.0
+PCL11404,Individual,Male,Australia,Asia Pacific,1999-07-13,Both,1,Agent Referral,4.0
+PCL11405,Individual,Male,UK,Europe,2000-09-07,Personal Use,0,Agent Referral,4.2
+PCL11406,Corporate,Male,China,Asia Pacific,1966-11-20,Investment,1,Event/Expo,3.8
+PCL11407,Corporate,Non-Binary,China,Asia Pacific,1970-05-10,Investment,1,Social Media,3.5
+PCL11408,Individual,Male,Australia,Asia Pacific,2001-01-30,Both,1,,4.5
+PCL11409,Individual,Female,USA,North America,1978-10-23,Investment,0,Agent Referral,4.0
+PCL11410,Individual,Male,UAE,Middle East,1988-03-19,Personal Use,0,Website,4.1
+PCL11411,Individual,Female,India,South Asia,1989-09-10,Personal Use,1,Social Media,4.4
+PCL11412,Individual,Male,USA,North America,1986-06-05,Investment,1,Agent Referral,4.5
+PCL11413,Individual,Female,UAE,Middle East,1963-07-19,Investment,1,Event/Expo,4.4
+PCL11414,Corporate,Male,UAE,Middle East,1976-05-07,Investment,0,Social Media,5.0
+PCL11415,Corporate,Male,UK,Europe,1959-07-13,Both,1,Social Media,
+PCL11416,Individual,Female,UAE,Middle East,1979-02-22,Both,0,Word of Mouth,4.7
+PCL11417,Individual,Female,UK,Europe,1990-03-15,Both,1,Social Media,
+PCL11418,Individual,Female,UK,Europe,1956-02-19,Investment,0,Event/Expo,4.7
+PCL11419,Individual,Male,India,South Asia,1989-08-13,Personal Use,0,Email Campaign,4.5
+PCL11420,Corporate,Male,UK,Europe,1968-09-02,Personal Use,0,Agent Referral,4.5
+PCL11421,Individual,Female,UAE,Middle East,1980-03-28,Investment,0,Agent Referral,4.8
+PCL11422,Individual,Male,China,Asia Pacific,1972-01-05,Investment,0,Agent Referral,4.7
+PCL11423,Individual,Female,USA,North America,1961-09-20,Investment,0,Word of Mouth,4.0
+PCL11424,Corporate,Male,Germany,Europe,1992-10-17,Both,1,Word of Mouth,3.5
+PCL11425,Individual,Female,Australia,Asia Pacific,2000-09-26,Personal Use,1,Website,3.0
+PCL11426,Individual,Female,Singapore,Asia Pacific,1963-03-28,Personal Use,0,Event/Expo,4.0
+PCL11427,Individual,Male,Australia,Asia Pacific,1996-09-03,Personal Use,1,Email Campaign,4.8
+PCL11428,Individual,Female,UAE,Middle East,1975-10-04,Investment,0,Email Campaign,3.6
+PCL11429,Individual,Male,Canada,North America,2001-09-27,Investment,1,Social Media,3.5
+PCL11430,Corporate,Male,China,Asia Pacific,1988-08-17,Personal Use,1,Agent Referral,4.1
+PCL11431,Individual,Male,UK,Europe,2000-03-26,Personal Use,1,Social Media,3.8
+PCL11432,Individual,Female,China,Asia Pacific,1977-05-20,Both,0,Agent Referral,4.6
+PCL11433,Individual,Male,USA,North America,1954-09-01,Investment,1,Word of Mouth,4.9
+PCL11434,Corporate,Male,China,Asia Pacific,1977-05-28,Investment,0,Word of Mouth,3.9
+PCL11435,Individual,Male,UAE,Middle East,1968-05-05,Both,0,Word of Mouth,4.5
+PCL11436,Individual,Male,China,Asia Pacific,1970-05-14,Investment,0,Agent Referral,4.3
+PCL11437,Corporate,Male,USA,North America,1970-09-20,Investment,0,Word of Mouth,4.1
+PCL11438,Individual,Male,UK,Europe,1977-04-19,Both,0,Agent Referral,5.0
+PCL11439,Individual,Female,UAE,Middle East,1957-12-11,Investment,0,Word of Mouth,4.7
+PCL11440,Corporate,Male,UK,Europe,1964-11-25,Investment,0,Website,
+PCL11441,Corporate,Male,UAE,Middle East,1970-04-10,Both,0,Email Campaign,4.5
+PCL11442,Individual,Male,India,South Asia,1990-04-03,Personal Use,1,Social Media,4.3
+PCL11443,Individual,Male,UK,Europe,1996-07-25,Personal Use,1,Social Media,3.7
+PCL11444,Corporate,Male,Germany,Europe,1974-01-22,Investment,0,Email Campaign,3.3
+PCL11445,Corporate,Female,Singapore,Asia Pacific,1964-09-18,Investment,0,Website,4.1
+PCL11446,Individual,Female,USA,North America,1999-03-17,Personal Use,1,Website,3.2
+PCL11447,Corporate,,USA,North America,1971-02-28,Investment,0,Agent Referral,
+PCL11448,Individual,Female,India,South Asia,1997-07-29,Investment,1,Email Campaign,4.0
+PCL11449,Individual,,France,Europe,1979-07-02,Investment,0,Website,5.0
+PCL11450,Corporate,Male,UAE,Middle East,1965-04-13,Investment,0,Social Media,4.2
+PCL11451,Individual,Male,France,Europe,1968-12-05,Investment,0,Word of Mouth,4.7
+PCL11452,Individual,Female,Australia,Asia Pacific,1991-12-13,Investment,1,Social Media,4.6
+PCL11453,Individual,,France,Europe,1957-08-01,Investment,0,,4.7
+PCL11454,Individual,Male,Singapore,Asia Pacific,1967-01-05,Both,0,Agent Referral,5.0
+PCL11455,Individual,Male,USA,North America,1995-05-08,Personal Use,1,Email Campaign,3.9
+PCL11456,Individual,Female,India,South Asia,1992-06-12,Personal Use,1,Website,2.5
+PCL11457,Individual,Female,Canada,North America,1997-04-17,Personal Use,0,Social Media,4.1
+PCL11458,Individual,Male,UK,Europe,1999-05-11,Personal Use,1,Social Media,3.8
+PCL11459,Individual,Female,Canada,North America,1999-08-21,Personal Use,1,Social Media,4.4
+PCL11460,Individual,Male,UK,Europe,1982-03-31,Investment,0,Word of Mouth,4.8
+PCL11461,Individual,Male,Singapore,Asia Pacific,1971-05-22,Investment,0,Word of Mouth,4.6
+PCL11462,Individual,Female,Singapore,Asia Pacific,1952-05-06,Investment,0,Website,4.2
+PCL11463,Individual,Non-Binary,UAE,Middle East,1954-01-12,Investment,0,Event/Expo,4.5
+PCL11464,Corporate,Male,UK,Europe,1973-12-25,Investment,0,Social Media,3.8
+PCL11465,Corporate,Male,China,Asia Pacific,1984-07-09,Investment,0,,3.9
+PCL11466,Individual,Male,Singapore,Asia Pacific,1955-07-27,Both,0,Event/Expo,4.8
+PCL11467,Corporate,Male,UK,Europe,1982-02-14,Investment,0,Event/Expo,4.7
+PCL11468,Individual,Male,Canada,North America,2000-01-11,Personal Use,1,Social Media,3.8
+PCL11469,Individual,Male,USA,North America,1965-04-09,Investment,0,Agent Referral,4.2
+PCL11470,Corporate,Male,UAE,Middle East,1964-07-21,Investment,0,Website,4.1
+PCL11471,Corporate,Male,UK,Europe,1957-03-18,Both,0,Website,5.0
+PCL11472,Individual,Female,Canada,North America,1995-07-29,Personal Use,1,Email Campaign,3.2
+PCL11473,Individual,Male,Canada,North America,1994-11-12,Personal Use,1,Social Media,3.5
+PCL11474,Corporate,,Germany,Europe,1972-01-30,Investment,1,Word of Mouth,3.9
+PCL11475,Corporate,Female,UK,Europe,1975-09-04,Investment,0,Agent Referral,
+PCL11476,Individual,Male,UK,Europe,1986-07-29,Investment,0,Agent Referral,4.5
+PCL11477,Individual,,Singapore,Asia Pacific,1981-07-22,Personal Use,0,Agent Referral,4.1
+PCL11478,Individual,Female,India,South Asia,2001-07-27,Both,1,Social Media,3.9
+PCL11479,Corporate,Female,UAE,Middle East,1959-03-25,Investment,0,Event/Expo,4.3
+PCL11480,Individual,Male,UAE,Middle East,1978-09-27,Investment,0,Agent Referral,4.0
+PCL11481,Individual,Female,USA,North America,2001-09-17,Both,1,Social Media,4.0
+PCL11482,Corporate,Male,UAE,Middle East,1976-04-29,Investment,0,Word of Mouth,4.0
+PCL11483,Individual,Female,USA,North America,1993-07-17,Personal Use,1,Social Media,4.6
+PCL11484,Corporate,,UK,Europe,1971-05-24,Personal Use,1,Event/Expo,3.7
+PCL11485,Corporate,Female,Singapore,Asia Pacific,1989-09-26,Investment,1,Website,4.0
+PCL11486,Corporate,Male,Singapore,Asia Pacific,1971-01-15,Investment,1,Agent Referral,4.4
+PCL11487,Corporate,Male,Germany,Europe,1972-11-16,Investment,0,Agent Referral,3.2
+PCL11488,Individual,,Canada,North America,1990-01-21,Investment,1,Website,2.5
+PCL11489,Individual,Male,Canada,North America,1989-10-04,Investment,1,,2.7
+PCL11490,Corporate,Male,Singapore,Asia Pacific,1977-06-07,Investment,1,Agent Referral,4.5
+PCL11491,Individual,Non-Binary,India,South Asia,1999-11-17,Personal Use,1,Word of Mouth,3.3
+PCL11492,Individual,Male,USA,North America,1991-05-25,Personal Use,1,Social Media,5.0
+PCL11493,Individual,Male,Australia,Asia Pacific,1994-06-10,Personal Use,0,Website,3.3
+PCL11494,Individual,Female,UAE,Middle East,1958-10-20,Personal Use,0,Social Media,4.7
+PCL11495,Corporate,Male,UAE,Middle East,1972-05-10,Investment,1,Agent Referral,4.7
+PCL11496,Individual,Male,India,South Asia,2001-09-17,Both,1,Social Media,4.8
+PCL11497,Individual,Male,UAE,Middle East,1981-05-14,Investment,1,Social Media,5.0
+PCL11498,Corporate,Male,UAE,Middle East,1980-09-17,Investment,1,Website,4.5
+PCL11499,Corporate,Female,UK,Europe,1963-09-26,Both,0,Agent Referral,4.7
+PCL11500,Corporate,Non-Binary,UK,Europe,1977-05-15,Investment,1,Word of Mouth,4.2
+PCL10733,Individual,Male,USA,North America,1963-04-01,Investment,1,Agent Referral,4.4
+PCL10809,Corporate,Female,Singapore,Asia Pacific,1961-05-30,Investment,0,Email Campaign,5.0
+PCL10885,Individual,Female,UAE,Middle East,1958-07-20,Investment,0,Website,4.8
+PCL11040,Individual,,Canada,North America,2001-06-08,Personal Use,1,Website,4.2
+PCL10322,Individual,Female,USA,North America,1975-01-25,Investment,0,Agent Referral,4.8
+PCL10804,Individual,Male,Canada,North America,1999-03-01,Personal Use,1,Email Campaign,3.3
+PCL10040,Individual,Male,USA,North America,1991-01-22,Personal Use,1,Website,3.7
+PCL10372,Individual,Female,UK,Europe,1962-11-25,Both,0,Agent Referral,4.7
+PCL10174,Individual,Male,UK,Europe,1991-08-30,Personal Use,1,Agent Referral,3.8
+PCL10233,Individual,Male,Singapore,Asia Pacific,1971-05-22,Investment,0,,4.2
+PCL10871,Individual,Female,Singapore,Asia Pacific,1966-08-21,Investment,1,Social Media,4.1
+PCL10591,Corporate,Female,China,Asia Pacific,1963-04-04,Personal Use,0,Agent Referral,4.2
+PCL10519,Individual,Male,India,South Asia,1992-05-28,Personal Use,0,Website,3.7
+PCL11181,Individual,Male,UAE,Middle East,1988-08-01,Investment,0,Event/Expo,4.3
+PCL11099,Corporate,Male,UAE,Middle East,1979-07-08,Investment,0,Agent Referral,4.4
+PCL10620,Individual,Male,Canada,North America,2000-11-26,Personal Use,1,,3.7
+PCL10486,Individual,,UK,Europe,1993-05-14,Personal Use,1,Email Campaign,2.7
+PCL11363,Individual,Female,UK,Europe,1991-07-23,Personal Use,1,Website,3.7
+PCL10036,Individual,Male,India,South Asia,1989-12-16,Investment,1,Website,2.9
+PCL10747,Corporate,,UAE,Middle East,1982-12-08,Investment,1,Website,4.3
+PCL10336,Individual,Male,Australia,Asia Pacific,1997-03-14,Personal Use,1,Agent Referral,3.5
+PCL10581,Individual,,India,South Asia,1994-03-18,Both,1,Website,3.8
+PCL10444,Corporate,Male,USA,North America,1969-03-18,Investment,1,Website,4.2
+PCL10097,Individual,Male,India,South Asia,1996-10-12,Personal Use,1,Website,3.8
+PCL10127,Individual,Male,India,South Asia,1990-11-16,Personal Use,1,Website,3.0
+PCL10190,Individual,Male,USA,North America,1991-03-29,Personal Use,1,Social Media,2.7
+PCL11289,Individual,Female,India,South Asia,1989-01-16,Both,1,Event/Expo,2.9
+PCL10254,Individual,Female,Canada,North America,1998-06-23,Investment,1,,4.2
+PCL11114,Individual,Male,France,Europe,1961-05-13,Both,0,Agent Referral,4.7
+PCL10608,Corporate,Female,USA,North America,1972-10-18,Investment,0,Social Media,3.3
