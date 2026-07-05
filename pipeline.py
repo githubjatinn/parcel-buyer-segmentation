@@ -209,3 +209,67 @@ with open("models/scaler.pkl", "wb") as f:
 
 print("models saved")
 print("pipeline done!")
+# --- dendrogram plot ---
+print("generating dendrogram...")
+from scipy.cluster.hierarchy import dendrogram, linkage
+
+sample_data = X_scaled[:200]  # use 200 rows so it doesnt get too crowded
+linked = linkage(sample_data, method="ward")
+
+plt.figure(figsize=(12, 6))
+dendrogram(
+    linked,
+    truncate_mode="level",
+    p=5,
+    leaf_rotation=90,
+    leaf_font_size=8,
+    color_threshold=0.7 * max(linked[:, 2])
+)
+plt.title("Hierarchical Clustering Dendrogram")
+plt.xlabel("Buyers (sample of 200)")
+plt.ylabel("Distance")
+plt.tight_layout()
+plt.savefig("outputs/dendrogram.png", dpi=150)
+plt.close()
+print("dendrogram saved")
+
+# --- pca visualization ---
+print("generating pca cluster plot...")
+from sklearn.decomposition import PCA
+
+pca = PCA(n_components=2)
+X_pca = pca.fit_transform(X_scaled)
+
+pca_df = pd.DataFrame({
+    "PC1": X_pca[:, 0],
+    "PC2": X_pca[:, 1],
+    "Cluster": df["segment_label"]
+})
+
+colors = {
+    "Corporate Buyers": "#2196F3",
+    "First-Time Buyers": "#FF9800",
+    "Luxury Investors": "#9C27B0",
+    "Global Investors": "#4CAF50"
+}
+
+plt.figure(figsize=(10, 7))
+for label, group in pca_df.groupby("Cluster"):
+    plt.scatter(
+        group["PC1"],
+        group["PC2"],
+        label=label,
+        alpha=0.6,
+        s=40,
+        color=colors[label]
+    )
+
+plt.title("PCA - Buyer Segments Visualization")
+plt.xlabel(f"Principal Component 1 ({round(pca.explained_variance_ratio_[0]*100, 1)}% variance)")
+plt.ylabel(f"Principal Component 2 ({round(pca.explained_variance_ratio_[1]*100, 1)}% variance)")
+plt.legend()
+plt.grid(True, alpha=0.3)
+plt.tight_layout()
+plt.savefig("outputs/pca_clusters.png", dpi=150)
+plt.close()
+print("pca plot saved")
